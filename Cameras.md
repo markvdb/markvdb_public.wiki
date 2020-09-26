@@ -4,7 +4,7 @@
 | [~~JVC GY-HM250E~~](https://eu.jvc.com/pro/pro-camcorders/4k-camcorders/GY-HM250E/)| 1/2.3"| 4k | [>=1900€ incl. VAT](https://geizhals.eu/jvc-gy-hm250e-a1856958.html)| v |
 | [Panasonix AG-CX350](https://business.panasonic.co.uk/professional-camera/4K-camcorders/ag-cx350#)| 1"|4k | [>=3200€ incl. VAT](https://geizhals.eu/panasonic-ag-cx350-a2014674.html) | v |
 | [Panasonic AG-UX90](https://pro-av.panasonic.net/en/products/ag-ux90e/index.html)| 1"|4k| [~1900€ incl. VAT](https://geizhals.eu/panasonic-ag-ux90-a1533603.html)| x |
-| [Panasonic HC-X1](https://shop.panasonic.com/cameras-and-camcorders/camcorders/HC-X1.html) | 1"|4k| [>=2300€ incl. VAT])| x|
+| [Panasonic HC-X1](https://shop.panasonic.com/cameras-and-camcorders/camcorders/HC-X1.html) | 1"|4k| [>=2300€ incl. VAT](https://geizhals.eu/panasonic-hc-x1-black-a1503685.html?)| x|
 | [Sony HXR-MC88](https://pro.sony/en_GB/products/handheld-camcorders/hxr-mc88#ProductSpecificationsBlock-hxr-mc88) | 1" | 1080p | [~1400€ incl. VAT](https://geizhals.eu/sony-hxr-mc88-a2036361.html#offerlist) | x |
 |[~~Sony HXR-MC2500~~](https://pro.sony/en_GB/products/shoulder-camcorders/hxr-mc2500#ProductSpecificationsBlock-hxr-mc2500) | 1/3.95"| 1080p | second hand only| v |
 | [Sony HXR-NX100](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx100#ProductSpecificationsBlock-hxr-nx100) | 1"|1080p | second hand only | v |
