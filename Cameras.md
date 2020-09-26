@@ -1,7 +1,7 @@
 | model | [sensor](https://en.wikipedia.org/wiki/Image_sensor_format#Table_of_sensor_formats_and_sizes) | res | LAN |~ price | rent at bc? |
-|-------|-----|----|-----|-------------|
+|-------|-----|----|-----|------|-------|
 | [Canon XA50](https://www.canon.co.uk/video-cameras/xa55-xa50/specifications/)| 1"| 4k| x | [>=2050€](https://geizhals.eu/canon-xa50-3669c003-a2024186.html)| x|
-| [Canon XA55](https://www.canon.co.uk/video-cameras/xa55-xa50/specifications/)| 1"| 4k| x| [>=2600€](https://geizhals.eu/canon-xa55-3668c003-a2024192.html)|x|
+| [Canon XA55](https://www.canon.co.uk/video-cameras/xa55-xa50/specifications/)| 1"| 4k| x | [>=2600€](https://geizhals.eu/canon-xa55-3668c003-a2024192.html)|x|
 | [Canon XF405](|1" |4k | v |[~3000€](https://geizhals.eu/canon-xf405-2212c009-a1688684.html) |[v](https://budgetcam.nl/product/canon-xf405) |
 | [~~JVC GY-HM250E~~](https://eu.jvc.com/pro/pro-camcorders/4k-camcorders/GY-HM250E/)| 1/2.3"| 4k | [>=1900€ incl. VAT](https://geizhals.eu/jvc-gy-hm250e-a1856958.html)| v |
 | [~~Panasonix AG-CX350~~](https://business.panasonic.co.uk/professional-camera/4K-camcorders/ag-cx350#)| 1"|4k | [>=3200€ incl. VAT](https://geizhals.eu/panasonic-ag-cx350-a2014674.html) | v |
