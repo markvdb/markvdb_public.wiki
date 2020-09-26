@@ -1,5 +1,6 @@
 | model | [sensor](https://en.wikipedia.org/wiki/Image_sensor_format#Table_of_sensor_formats_and_sizes) | res | ~ price | rent at bc? |
 |-------|-----|----|-----|-------------|
+| [Canon XF405]| | | | |
 | [~~JVC GY-HM250E~~](https://eu.jvc.com/pro/pro-camcorders/4k-camcorders/GY-HM250E/)| 1/2.3"| 4k | [>=1900€ incl. VAT](https://geizhals.eu/jvc-gy-hm250e-a1856958.html)| v |
 | [Panasonix AG-CX350](https://business.panasonic.co.uk/professional-camera/4K-camcorders/ag-cx350#)| 1"|4k | [>=3200€ incl. VAT](https://geizhals.eu/panasonic-ag-cx350-a2014674.html) | v |
 | [Sony HXR-MC88](https://pro.sony/en_GB/products/handheld-camcorders/hxr-mc88#ProductSpecificationsBlock-hxr-mc88) | 1" | 1080p | [~1400€ incl. VAT](https://geizhals.eu/sony-hxr-mc88-a2036361.html#offerlist) | x |
