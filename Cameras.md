@@ -4,7 +4,7 @@
 | [Panasonix AG-CX350](https://business.panasonic.co.uk/professional-camera/4K-camcorders/ag-cx350#)| 1"|4k | [>=3200€ incl. VAT](https://geizhals.eu/panasonic-ag-cx350-a2014674.html) | v |
 | [Sony HXR-MC88](https://pro.sony/en_GB/products/handheld-camcorders/hxr-mc88#ProductSpecificationsBlock-hxr-mc88) | 1" | 1080p | [~1400€ incl. VAT](https://geizhals.eu/sony-hxr-mc88-a2036361.html#offerlist) | x |
 |[~~Sony HXR-MC2500~~](https://pro.sony/en_GB/products/shoulder-camcorders/hxr-mc2500#ProductSpecificationsBlock-hxr-mc2500) | 1/3.95"| 1080p | second hand only| v |
-| [Sony HXR-NX100](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx100#ProductSpecificationsBlock-hxr-nx100) | 1080p | second hand only | v |
-| [Sony HXR-NX200](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx200#ProductSpecificationsBlock-hxr-nx200) | 4k | [>= ~2200€ incl. VAT](https://geizhals.eu/sony-hxr-nx200-a1900734.html) | v |
-| [Sony PXW-X70](https://pro.sony/en_GB/products/handheld-camcorders/pxw-x70#ProductSpecificationsBlock-pxw-x70) | 4k (optional license) | second hand only | v |
+| [Sony HXR-NX100](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx100#ProductSpecificationsBlock-hxr-nx100) | 1"|1080p | second hand only | v |
+| [Sony HXR-NX200](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx200#ProductSpecificationsBlock-hxr-nx200) | 1"|4k | [>= ~2200€ incl. VAT](https://geizhals.eu/sony-hxr-nx200-a1900734.html) | v |
+| [Sony PXW-X70](https://pro.sony/en_GB/products/handheld-camcorders/pxw-x70#ProductSpecificationsBlock-pxw-x70) | 1"| 4k (optional license) | second hand only | v |
 | [Sony PXW-Z90](https://pro.sony/en_GB/products/handheld-camcorders/pxw-z90#ProductSpecificationsBlock-pxw-z90) | 4k | [>=2800€ incl. VAT](https://geizhals.eu/sony-pxw-z90-a1705602.html#offerlist) | x |
