@@ -10,5 +10,5 @@
 |[~~Sony HXR-MC2500~~](https://pro.sony/en_GB/products/shoulder-camcorders/hxr-mc2500#ProductSpecificationsBlock-hxr-mc2500) | 1/3.95"| 1080p | second hand only| v |
 | [Sony HXR-NX100](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx100#ProductSpecificationsBlock-hxr-nx100) | 1"|1080p | second hand only | v |
 | [Sony HXR-NX200](https://pro.sony/en_GB/products/handheld-camcorders/hxr-nx200#ProductSpecificationsBlock-hxr-nx200) | 1"|4k | [>= ~2200€ incl. VAT](https://geizhals.eu/sony-hxr-nx200-a1900734.html) | v |
-| [Sony PXW-X70](https://pro.sony/en_GB/products/handheld-camcorders/pxw-x70#ProductSpecificationsBlock-pxw-x70) | 1"| 4k (optional license) | second hand only | v |
+| [Sony PXW-X70](https://pro.sony/en_GB/products/handheld-camcorders/pxw-x70#ProductSpecificationsBlock-pxw-x70) | 1"| 4k (optional license) | second hand only [1](https://www.ebay.de/itm/Sony-PXW-X70-Camcorder-Schwarz/154104351138?epid=222715185&hash=item23e155c9a2%3Ag%3AQgwAAOSw9OlfbwRI&LH_ItemCondition=3000)| v |
 | [Sony PXW-Z90](https://pro.sony/en_GB/products/handheld-camcorders/pxw-z90#ProductSpecificationsBlock-pxw-z90) | 1"| 4k | [>=2800€ incl. VAT](https://geizhals.eu/sony-pxw-z90-a1705602.html#offerlist) | x |
