@@ -11,6 +11,20 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 
 ## Spinaziequiche
 
+## Vegetarische maki
+
+| ingrediënt | hoeveelheid | prijs |
+| ---------- | ----------- | ----- |
+| [avocado](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/15840/hass-avocado-klaar-om-te-eten) | 1 | 1€|
+| [komkommer](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/29750/groenten-komkommer-1st) | 1/2| 0.34€|
+| wortel | 1 st | 0.1€|
+| [sushirijst](https://exoticworld.be) | 150g | 0.3€|
+| [philadelphia light](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/4188/philadelphia-kaas-original-light-320g)| 100g| 0.94€|
+| [sojasaus](https://exoticworld.be) | 50ml | 0.2€ |
+| [wasabipoeder](https://exoticworld.be)| 1 koffielepel | 0.1€|
+| [gember](https://exoticworld.be)| ? | 0.2€ |
+| TOTAAL | | 3.18€ |
+
 ## Aloo gobi
 
 ## Rode biet/feta-slaatje met humus en patatjes
