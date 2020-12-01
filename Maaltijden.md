@@ -4,7 +4,7 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | wat | tijd/2 pers. | prijs/2 pers. |
 | --- | -------------| ------------- |
 | spinaziequiche | 45 min | 2€ |
-| vegetarische maki | 30 min | 2€ |
+| vegetarische maki | 30 min | 3.18€ |
 | aloo gobi | 40 min | 2€ |
 | rode biet/feta-slaatje, humus, patatjes| 30 min | 3.25€ |
 | notenburger, slaatje, pasta |
