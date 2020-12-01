@@ -6,7 +6,7 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | spinaziequiche | 45 min | 2€ |
 | vegetarische maki | 30 min | 2€ |
 | aloo gobi | 40 min | 2€ |
-| rode biet/feta-slaatje, humus, patatjes| 30 min | 2€ |
+| rode biet/feta-slaatje, humus, patatjes| 30 min | 3.25€ |
 | notenburger, slaatje, pasta |
 
 ## Spinaziequiche
@@ -23,3 +23,4 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | [olijfolie](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/13120/everyday-olijfolie-extra-vierge-1l) | 25 ml | 0.1€|
 | [aardappelen](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/5140/boni-selection-bio-aardappelen-vastkokend-2-5kg) | 400g | 0.91€|
 | kruiden | naar smaak | 0.1€ |
+| TOTAAL | | 3.25€ |
