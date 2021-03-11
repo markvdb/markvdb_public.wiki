@@ -3,6 +3,7 @@
 | 2 | Canon XF405+ extra accu | 7434013081092 | [kamera-express.nl](https://www.kamera-express.nl/product/12254096/canon-xf405-camcorder-bp-820-accu/) | 3029€ |
 | 2 | cameratas |
 | 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
+| 1 | Blackmagic ATEM Mini Pro |  | [kamera-express.nl](https://www.kamera-express.nl/product/12335406/blackmagic-atem-mini-pro-) | 679€ | lokale opname enkel van de gemixte stream |
 | 1 | Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ | aparte lokale opnames van de inkomende streams pre-mix mogelijk |
 | 4 | Blackmagic Micro Converter BiDirect SDI/HDMI 3G | 9338716007008 | [kamera-express.nl](https://www.kamera-express.nl/product/12354219/blackmagic-micro-converter-bidirect-sdi-hdm/)| 79€ | stockproblemen, kan ik desnoods academie op korte termijn uit de brand helpen met eigen materiaal|
 | 4 | usb-batterij met micro usb-kabel | | | | batterijvoeding micro-converters meestal niet nodig want toestel met usb stroomuitvoer in de buurt |
