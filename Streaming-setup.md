@@ -5,7 +5,7 @@
 | 2 | cameratas |
 | ? | generieke USB C-SSD 2 Tb | n/a | gewoonlijke it-leverancier? | 250€ | opslag koppelen aan ATEM|
 | 4 | Blackmagic Micro Converter BiDirect SDI/HDMI 3G | 9338716007008 | [kamera-express.nl](https://www.kamera-express.nl/product/12354219/blackmagic-micro-converter-bidirect-sdi-hdm/)| 79€ | stockproblemen, kan ik desnoods academie op korte termijn uit de brand helpen met eigen materiaal|
-| 4 | usb-batterij met micro usb-kabel |
+| 4 | usb-batterij met micro usb-kabel | | | | batterijvoeding micro-converters meestal niet nodig want toestel met usb stroomuitvoer in de buurt |
 | 2 | Procab SDI op haspel 50m | ? | [bax](https://www.bax-shop.nl/bnc-video-kabel/procab-prx160-prime-haspel-met-bnc-kabel-50-meter)  | 275€ | 7 weken levertijd, vereist kort extra sdi-kabeltje voor aansluiting; alternatief zelf krimpen met neutrik-connectoren |
 | 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
 | 4 | SD-kaart 128 Gb Sandisk Extreme pro | | gewoonlijke it-leverancier? | 25€ | |
