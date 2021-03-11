@@ -14,5 +14,5 @@
 ## Uit te klaren
 - elektrisch materiaal: verlengsnoer op haspel, stopcontactlatten, ...
 - Pelican case voor mixer met extra scherm en ventilatie
-- laptop voor bediening
+- laptop voor bediening mixer. Het toestel kan al redelijk wat doen zonder, mits degelijk ingesteld vaste eindpunt...
 - opleiding?
