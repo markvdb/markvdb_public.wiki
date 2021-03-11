@@ -16,3 +16,4 @@
 - Pelican case voor mixer met extra scherm en ventilatie
 - laptop voor bediening mixer. Het toestel kan al redelijk wat doen zonder, mits degelijk ingesteld vaste eindpunt...
 - opleiding?
+- streamingplatform(en). Daar zou elke eindgebruiker zich zelf mee bezighouden.
