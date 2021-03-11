@@ -8,3 +8,6 @@
 | 2 | Procab SDI op haspel 50m | ? | [bax](https://www.bax-shop.nl/bnc-video-kabel/procab-prx160-prime-haspel-met-bnc-kabel-50-meter)  | 275€ | 7 weken levertijd, vereist kort extra sdi-kabeltje voor aansluiting; alternatief zelf krimpen met neutrik-connectoren |
 | 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
 | 4 | SD-kaart 128 Gb Sandisk Extreme pro | | | 100€ | lokale it-leverancier |
+
+## Opmerkingen
+- Het zou interessant kunnen zijn ook een of meerdere haspels CAT6 SFTP non-cca flex kabel te voorzien.
