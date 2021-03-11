@@ -1,15 +1,15 @@
 | aantal | item | EAN | leverancier | stukprijs | opmerkingen |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ | aparte lokale opnames van de inkomende streams pre-mix mogelijk |
 | 2 | Canon XF405+ extra accu | 7434013081092 | [kamera-express.nl](https://www.kamera-express.nl/product/12254096/canon-xf405-camcorder-bp-820-accu/) | 3029€ |
 | 2 | cameratas |
-| ? | generieke USB C-SSD 2 Tb | n/a | gewoonlijke it-leverancier? | 250€ | opslag koppelen aan ATEM|
+| 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
+| 1 | Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ | aparte lokale opnames van de inkomende streams pre-mix mogelijk |
 | 4 | Blackmagic Micro Converter BiDirect SDI/HDMI 3G | 9338716007008 | [kamera-express.nl](https://www.kamera-express.nl/product/12354219/blackmagic-micro-converter-bidirect-sdi-hdm/)| 79€ | stockproblemen, kan ik desnoods academie op korte termijn uit de brand helpen met eigen materiaal|
 | 4 | usb-batterij met micro usb-kabel | | | | batterijvoeding micro-converters meestal niet nodig want toestel met usb stroomuitvoer in de buurt |
 | 2 | Procab SDI op haspel 50m | ? | [bax](https://www.bax-shop.nl/bnc-video-kabel/procab-prx160-prime-haspel-met-bnc-kabel-50-meter)  | 275€ | 7 weken levertijd, vereist kort extra sdi-kabeltje voor aansluiting; alternatief zelf krimpen met neutrik-connectoren |
-| 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
 | 4 | SD-kaart 128 Gb Sandisk Extreme pro | | gewoonlijke it-leverancier? | 25€ | |
 | 2 | CAT6 SFTP netwerkkabel (non-cca!) op haspel | | [allekabels](https://www.allekabels.be/netwerk-kabel-per-rol/4581/1097739/cat-6-sftp-netwerkkabel-op-haspel-90-meter.html) | 250€ | goedkopere alternatieven bestaan, IT-budget? |
+| ? | generieke USB C-SSD 2 Tb | n/a | gewoonlijke it-leverancier? | 250€ | opslag koppelen aan ATEM|
 
 ## Uit te klaren
 - elektrisch materiaal: verlengsnoer op haspel, stopcontactlatten, ...
