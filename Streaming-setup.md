@@ -4,5 +4,5 @@
 | 2 | Canon XF405+ extra accu | 7434013081092 | [kamera-express.nl](https://www.kamera-express.nl/product/12254096/canon-xf405-camcorder-bp-820-accu/) | 3029€ |
 | 2 | cameratas |
 | ? | generieke USB C-SSD 2 Tb | n/a | | |
-| 4 | Blackmagic Micro Converter BiDirect SDI/HDMI 3G | 9338716007008 | 79€ | stockproblemen, kan ik desnoods academie op korte termijn uit de brand helpen met eigen materiaal|
+| 4 | Blackmagic Micro Converter BiDirect SDI/HDMI 3G | 9338716007008 | [kamera-express.nl](https://www.kamera-express.nl/product/12354219/blackmagic-micro-converter-bidirect-sdi-hdm/?channable=01a06a696400313233353432313982)| 79€ | stockproblemen, kan ik desnoods academie op korte termijn uit de brand helpen met eigen materiaal|
 | 2 | SDI op rol 50m | ? | [bax](https://www.bax-shop.nl/bnc-video-kabel/procab-prx160-prime-haspel-met-bnc-kabel-50-meter)  | 275€ | 7 weken levertijd, vereist kort extra sdi-kabeltje voor aansluiting; alternatief zelf krimpen met neutrik-connectoren |
