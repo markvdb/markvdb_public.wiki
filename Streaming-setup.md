@@ -1,4 +1,5 @@
-| item | EAN | leverancier | prijs |
+| item | EAN | leverancier | prijs | opmerkingen |
 | --- | --- | --- | --- |
-| Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ |
+| Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ | aparte lokale opnames van de inkomende streams pre-mix mogelijk |
 | Canon XF405+ extra accu | 7434013081092 | [kamera-express.nl](https://www.kamera-express.nl/product/12254096/canon-xf405-camcorder-bp-820-accu/) | 3029€ |
+| generieke USB-schijf | n/a |
