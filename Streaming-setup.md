@@ -1,7 +1,7 @@
 | aantal | item | EAN | leverancier | stukprijs | opmerkingen |
 | --- | --- | --- | --- | --- | --- |
 | 2 | Canon XF405+ extra accu | 7434013081092 | [kamera-express.nl](https://www.kamera-express.nl/product/12254096/canon-xf405-camcorder-bp-820-accu/) | 3029€ |
-| 2 | cameratas |
+| 2 | cameratas Camrade run&gunBag smal | 8718591671166 | [kamera-express.nl](https://www.kamera-express.nl/product/122062757/camrade-run-gunbag-small/?channable=01a06a696400313232303632373537fb) | 164€ |
 | 2 | Manfrotto MVH502A/546BK | n/a | [kamera-express.nl](https://www.kamera-express.nl/product/12177844/manfrotto-mvh502a-546bk/) | 699€ | inclusief tas |
 | 1 | Blackmagic ATEM Mini Pro |  | [kamera-express.nl](https://www.kamera-express.nl/product/12335406/blackmagic-atem-mini-pro-) | 679€ | lokale opname enkel van de gemixte stream |
 | 1 | Blackmagic ATEM Mini Pro ISO | 9338716006872 | [kamera-express.nl](https://www.kamera-express.nl/product/12344421/blackmagic-atem-mini-pro-iso/) | 999€ | aparte lokale opnames van de inkomende streams pre-mix mogelijk |
