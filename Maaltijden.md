@@ -8,6 +8,7 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | aloo gobi | 40 min | 2€ |
 | rode biet/feta-slaatje, humus, patatjes| 30 min | 3.25€ |
 | notenburger, slaatje, pasta |
+| veggie samosa |
 
 ## Spinaziequiche
 
@@ -38,3 +39,12 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | [aardappelen](https://colruyt.collectandgo.be/cogo/nl/artikeldetail/5140/boni-selection-bio-aardappelen-vastkokend-2-5kg) | 400g | 0.91€|
 | kruiden | naar smaak | 0.1€ |
 | TOTAAL | | 3.25€ |
+
+## Veggie samosa
+| ingrediënt | hoeveelheid | prijs |
+| ---------- | ----------- | ----- |
+| [bladerdeeg ](https://fic.colruytgroup.com/productinfo/nl/cogo/30235)| 450g (1 pak) | 0.99€ |
+| erwten bio | 150g | |
+| aardappelen bio | 250g | |
+| kruiden | naar smaak | 0.1€ |
+| TOTAAL | | |
