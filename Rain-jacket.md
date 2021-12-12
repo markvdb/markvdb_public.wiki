@@ -1,3 +1,14 @@
+## Gekozen
+
+https://www.paramo-clothing.de/en-eu/explore-range/product/mens-cascada-waterproof-jacket/
+
+- flappen beschermen waterdoorlatende ritsen
+- repareerbare stof (in tegenstelling tot andere waterdichte jassen!)
+- eenvoudig te onderhouden met betaalbaar DWR-middel
+- traditioneel ontwerp (15 jaar oud)
+- aanvaardbare prijs: 320€
+- uitermate lange levensduur
+
 ## Textiel
 
 | brand | waterproof | breathable | maintenance | durable | price |
