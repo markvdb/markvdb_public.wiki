@@ -7,3 +7,5 @@
 | The North Face FutureLight | | | | | |
 | Patagonia H2No | | | | | |
 | Polartex Neoshell | | | | | |
+
+- Páramo zou geen degelijke waterdichte ritsen hebben?
