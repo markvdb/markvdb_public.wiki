@@ -1,5 +1,5 @@
 | brand | waterproof | breathable | durable | 
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | eVent | | | |
 | GORE-TEX Pro new | | | |
 | Páramo Nikwax | | | |
