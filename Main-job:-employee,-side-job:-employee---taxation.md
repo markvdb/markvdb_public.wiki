@@ -1,7 +1,7 @@
 Imagine you have a main job as an employee. You decide to get a side job as a normal employee too. How much do you get to keep after taxes and social security contributions?
 
 | item | monthly | yearly | net/month | net/year | employer cost/month | employer cost/year | remarks |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | gross wage ex. end of year bonus and holiday pay | 1250€ | 15000€ | 581.88€ | 6982.5€ | 1562.5€ | 18750€ |
 | end of year bonus and holiday pay | 200€ | 2400€ | 200€ | 2400€ |
 | mobility budget (max) | 290€ | 3480€ | 290€ | 3480€ |
