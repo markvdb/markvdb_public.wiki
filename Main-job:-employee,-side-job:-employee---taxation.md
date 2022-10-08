@@ -1,10 +1,16 @@
-Imagine you have a main job as an employee. You decide to get a side job as a normal employee too. How much do you get to keep after taxes and social security contributions?
+Imagine you have a main job as an employee. You decide to get a side job as a normal employee too. How much could you possibly get to keep after taxes and social security contributions?
+
+Parameters for this scenario:
+- 50% tax bracket from first job
+- 6.9% of local taxes, calculated as a percentage of the federal taxes, on top of those
+- (very) lenient employer willing to give you all kinds of possible net benefits
+- maximum net cash benefits
 
 | item | gross/m | gross/y | net/m | net/y | employer cost/m | employer cost/y | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | wage ex. end of year bonus and holiday pay | 1250€ | 15000€ | 581.88€ | 6982.5€ | 1562.5€ | 18750€ |
 | end of year bonus and holiday pay | 200€ | 2400€ | 93.10€ | 1117.2€ | 250€ | 3000€ |
-| mobility budget (max) | 290€ | 3480€ | 290€ | 3480€ | 290€ | 3480€ | no car, no payout |
+| mobility budget (max) | 290€ | 3480€ | 290€ | 3480€ | 290€ | 3480€ | mortgage repayment if living within 10km or working from home a lot |
 | meal vouchers | 69.1€ | 829.2€ | 69.1€ | 829.2€ |  69.1€ | 829.2€ | 
 | home office use compensation | 142.95€ | 1715.40€ | 142.95€ | 1715.40€ | 142.95€ | 1715.40€ | only from one employer |
 | home internet use compensation | 20€ | 240€ | 20€ | 240€ | 20€ | 240€ | only from one employer |
