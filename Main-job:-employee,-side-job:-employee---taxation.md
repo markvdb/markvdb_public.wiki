@@ -1,4 +1,4 @@
-Imagine you have a main job as an employee. You decide to get a side job as a normal employee too. How much could you possibly get to keep after taxes and social security contributions?
+Imagine you have a main job as an employee. You decide to get a 19 hours/week side job as a normal employee on top. How much could you get to keep after taxes and social security contributions?
 
 Parameters for this scenario:
 - 50% tax bracket from first job
