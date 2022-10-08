@@ -8,7 +8,7 @@ Parameters for this scenario:
 
 | item | gross/m | gross/y | net/m | net/y | employer cost/m | employer cost/y | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| wage ex. eoyear bonus & holiday pay | 1250€ | 15000€ | 581.88€ | 6982.5€ | 1562.5€ | 18750€ |
+| wage ex. eoy bonus & holiday pay | 1250€ | 15000€ | 581.88€ | 6982.5€ | 1562.5€ | 18750€ |
 | eoy bonus & holiday pay | 200€ | 2400€ | 93.10€ | 1117.2€ | 250€ | 3000€ |
 | mobility budget (max) | 290€ | 3480€ | 290€ | 3480€ | 290€ | 3480€ | mortgage repayment if living within 10km or working from home a lot |
 | meal vouchers | 69.1€ | 829.2€ | 69.1€ | 829.2€ |  69.1€ | 829.2€ | 
