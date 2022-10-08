@@ -25,3 +25,4 @@ Some conclusions:
 - net earnings, subsidised cleaner ("dienstencheques", "titres service") : ~10.64€/h ([source](https://www.hln.be/geld/hoeveel-verdient-een-poetshulp~ae0b1a67/))
 - net earnings including holiday pay and eoy bonus, flexi job: 12.54€/h
 - net earnings, freelance with 30% standard deduction, 21750€/y ex. VAT (=minimal gross employer salary cost): 15.57€/h
+  - calculation: ```((21750-16800)*(1-.213*(1-.5*1.069))+16800*.58)/(76*12)```
