@@ -10,6 +10,6 @@ Imagine you have a main job as an employee. You decide to get a side job as a no
 | home internet use compensation | 20€ | 240€ | 20€ | 240€ | 20€ | 240€ | only from one employer |
 | home computer use compensation | 20€ | 240€ | 20€ | 240€ | 20€ | 240€ | only from one employer |
 | ecocheques | 20.83€ | 250€ | 20.83€ | 250€ | 20.83€ | 250€ |
-| '''TOTAL''' | | | 1237.86€ | 14854.3€ | 2380.63€ | 28567.6€|
+| '''TOTAL''' | | 24154.6€ | 1237.86€ | 14854.3€ | 2380.63€ | 28567.6€|
 | bicycle allowance/km | 0.25€ | n/a | | | | | can be combined with mobility budget |
 
