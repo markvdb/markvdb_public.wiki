@@ -1,6 +1,6 @@
 ## Do this today!
 - wake up with your natural sleep cycle
-- go outside immediately into the natural light and looked up, gotten sunlight on your skin
+- go outside immediately into the natural light and look up, get sunlight on your skin
 - go for a short walk, run, bicycle ride or swim
 - wash, shave, brush teeth
 - have breakfast
