@@ -1,12 +1,26 @@
-## Have you done this today?
-- gotten out of bed and gone outside immediately into the natural light
-- washed, saved, brushed teeth?
-- excercised
-- had breakfast
-- done something together with your significant other
-- done something together with a friend
-- read a book
-- listened attentively to an interesting podcast
-- danced
-- played music
-- 
+## Do this today!
+- wake up with your natural sleep cycle
+- go outside immediately into the natural light and looked up, gotten sunlight on your skin
+- go for a short walk, run, bicycle ride or swim
+- wash, shave, brush teeth
+- have breakfast
+- write thoughts for the day: what am I grateful for, what am I excited about today, what are my priorities today
+- walk or cycle to the office
+- switch of phone, chat, email and for up to three hours of work without interruptions. Educate any colleagues about your mode of operation.
+- batch reply to email and voice messages
+- go for a walk at luch
+- if possible, eat a healthy lunch salad together with someone
+- switch of phone, chat, email and three hours of work without interruptions. Educate any colleagues about your mode of operation.
+- batch reply to email and voice messages
+- walk or cycle back home
+- do some more intensive sports on the way home: weight lifting, ...
+- dump all screens in a box after 7:30pm
+- do something with the void:
+  - together with your significant other
+    - dance
+    - play music
+  - together with a friend
+  - on your own:
+    - read a book
+    - listen attentively to an interesting podcast
+    - play music
