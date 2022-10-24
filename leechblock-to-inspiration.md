@@ -1,4 +1,5 @@
 ## Have you done this today?
+- gotten out of bed and gone outside immediately into the natural light
 - washed, saved, brushed teeth?
 - excercised
 - had breakfast
