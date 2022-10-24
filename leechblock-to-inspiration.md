@@ -1,1 +1,11 @@
-- Have you been outside today?
+## Have you done this today?
+- washed, saved, brushed teeth?
+- excercised
+- had breakfast
+- done something together with your significant other
+- done something together with a friend
+- read a book
+- listened attentively to an interesting podcast
+- danced
+- played music
+- 
