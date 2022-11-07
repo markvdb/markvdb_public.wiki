@@ -29,7 +29,7 @@ I want a speed pedelec that is:
 - This means I need about 1.4 kWh of usable battery capacity: 70km * 20 Wh/km = 1400 Wh.
 
 ## Cheap to maintain
-- I aim for 0.10€/km TOC over 28000km (5 years * 5600km/year).
+- I aim for 0.10-0.15€/km TOC over 28000km in 5 years.
 - Central motors die quickly at 45km/h and long distances, so I want a rear hub motor. 
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
 - The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
