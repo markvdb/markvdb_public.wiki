@@ -16,3 +16,4 @@ I want a speed pedelec that is:
 
 ## Cheap to maintain
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
+- The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
