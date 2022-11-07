@@ -6,11 +6,11 @@ I want a speed pedelec that is:
 - [cheap to maintain](#cheap-to-maintain)
 
 ## Cheap to buy
+- I want my means of transportation to be safe and cheap.
+- New or second hand? Either is fine.
 - Cheap brand or ugly looks? I don't care.
-- I want my means of transportation to be safe.
 - EU type certification would be nice.
 - I will also settle for local or small series certification as long as I can legally register it in Belgium.
-- Second hand is fine.
 
 ## Sufficiently legal
 - I will properly register my 45km/h ebike as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
