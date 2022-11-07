@@ -9,8 +9,7 @@ I want a speed pedelec that is:
 - I want my means of transportation to be safe and cheap to buy.
 - New or second hand? Either is fine.
 - Cheap brand or ugly looks? I don't care.
-- EU type certification would be nice.
-- I will also settle for local or small series certification as long as I can legally register it in Belgium.
+- Certified. EU type certification would be nice. I will also settle for local or small series certification as long as I can legally register it in Belgium.
 - Budget allowing, I would love to have a belt drive and hub gears.
 
 ## Sufficiently legal
