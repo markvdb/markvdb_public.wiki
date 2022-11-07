@@ -37,6 +37,6 @@ I want a speed pedelec that is:
 ## Candidates
 | brand | model | price | battery | motor | controller | display | bus | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ | 2x825Wh Hailong | Bafang | Bafang | Bafang | none | |
-| Bulls | Green mover E45 2012-2016 | 1000-2500€ (second hand) | 36V | Go Swiss | Go Swiss | Go Swiss | Go Swiss bike bus | |
-| Bulls | Outlaw E45 2012-2016 | 1000-2500€ (second hand) | 36V | Go Swiss | Go Swiss | Go Swiss | Go Swiss bike bus | |
+| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ | 2x 48V 825Wh Hailong | Bafang | Bafang | Bafang | none | |
+| Bulls | Green mover E45 2012-2016 | 1000-2500€ (second hand) | 36V 735Wh | Go Swiss | Go Swiss | Go Swiss | Go Swiss bike bus | |
+| Bulls | Outlaw E45 2012-2016 | 1000-2500€ (second hand) | 36V 735Wh | Go Swiss | Go Swiss | Go Swiss | Go Swiss bike bus | |
