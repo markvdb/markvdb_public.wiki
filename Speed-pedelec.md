@@ -1,9 +1,16 @@
 I want a speed pedelec that is:
+- [cheap to buy](#cheap-to-buy)
 - [sufficiently legal](#sufficiently-legal)
 - [not user hostile](#not-user-hostile)
 - [capable of 70 km at 45km/h](#capable-of-70-km-at-45km/h)
-- [cheap to buy](#cheap-to-buy)
 - [cheap to maintain](#cheap-to-maintain)
+
+## Cheap to buy
+- Cheap brand or ugly looks? I don't care.
+- I want my means of transportation to be safe.
+- EU type certification would be nice.
+- I will also settle for local or small series certification as long as I can legally register it in Belgium.
+- Second hand is fine.
 
 ## Sufficiently legal
 - I will properly register my 45km/h ebike as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
@@ -14,7 +21,12 @@ I want a speed pedelec that is:
 - Replacing the battery cells in the manufacturer provided battery is possible and not actively prevented.
 - Using a generic battery as a range extender is possible and not actively prevented.
 
+## Capable of 70 km at 45km/h
+- Expected power consumption at 45 km/h should be under 20 Wh/km.
+- This means I need about 1.4 kWh of usable battery capacity: 70km * 20 Wh/km = 1400 Wh.
+
 ## Cheap to maintain
 - The motor is in the rear hub. Central motors die quickly.
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
 - The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
+- Keeping the battery in the 20-90% range will do wonders for battery life. That means I need about 1400/.07 Wh = 2000 Wh.
