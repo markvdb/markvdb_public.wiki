@@ -6,8 +6,8 @@ I want a speed pedelec that is:
 - [cheap to maintain](#cheap-to-maintain)
 
 ## Sufficiently legal
-- I will properly register my speed pedelec as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
-- I will take out insurance if legally mandated.
+- I will properly register my 45km/h ebike as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
+- I will take out insurance if mandatory.
 - I am willing to accept minor aftermarket modifications not in line with the draconian EU type certification measures for vehicle class L1e-b. Think motor replacement with a very similar motor of the same brand, or an additional battery, not 60km/h motor tuning.
 
 ## Not user hostile
