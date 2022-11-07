@@ -35,6 +35,7 @@ I want a speed pedelec that is:
 - Keeping the battery in the 20-90% range will do wonders for battery life. That means I ideally need about 1400/.07 Wh = 2000 Wh.
 
 ## Candidates
-| brand | model | price | battery | motor | controller | remarks |
+| brand | model | price | battery | motor | controller | display | bus | remarks |
 | --- | --- | --- | --- | --- | --- | --- |
-| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ | 2x825Wh Hailong | Bafang | Bafang | |
+| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ | 2x825Wh Hailong | Bafang | Bafang | none | |
+| Bulls | Green mover | 1000-2500€ (second hand) | 36V | Go Swiss | Go Swiss | Go Swiss | Go Swiss bike bus | |
