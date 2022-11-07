@@ -1,9 +1,9 @@
 I want a speed pedelec that is:
 - [sufficiently legal](#sufficiently-legal)
 - [not user hostile](#not-user-hostile)
-- capable of doing 70 km in one go using max motor support
+- capable of doing 70 km at 45km/h
 - cheap to buy
-- cheap and easy to maintain
+- [cheap to maintain](#cheap-to-maintain)
 
 ## Sufficiently legal
 - I will properly register my speed pedelec as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
@@ -13,3 +13,6 @@ I want a speed pedelec that is:
 ## Not user hostile
 - Replacing the battery cells in the manufacturer provided battery is possible and not actively prevented.
 - Using a generic battery as a range extender is possible and not actively prevented.
+
+## Cheap to maintain
+- The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to do the mechanical maintenance.
