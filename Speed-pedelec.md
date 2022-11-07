@@ -36,5 +36,5 @@ I want a speed pedelec that is:
 
 ## Candidates
 | brand | model | price | battery | motor | controller | remarks |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
 | Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ | 2x825Wh Hailong | Bafang | Bafang | |
