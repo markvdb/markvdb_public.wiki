@@ -6,27 +6,31 @@ I want a speed pedelec that is:
 - [cheap to maintain](#cheap-to-maintain)
 
 ## Cheap to buy
-- I want my means of transportation to be safe and cheap.
+- I want my means of transportation to be safe and cheap to buy.
 - New or second hand? Either is fine.
 - Cheap brand or ugly looks? I don't care.
 - EU type certification would be nice.
 - I will also settle for local or small series certification as long as I can legally register it in Belgium.
+- Budget allowing, I would love to have a belt drive and hub gears.
 
 ## Sufficiently legal
 - I will properly register my 45km/h ebike as a speed pedelec instead of tuning a 25km/h bicycle like so many people do.
 - I will take out insurance if mandatory.
 - I am willing to accept minor aftermarket modifications not in line with the draconian EU type certification measures for vehicle class L1e-b. Think motor replacement with a very similar motor of the same brand, or an additional battery, not 60km/h motor tuning.
 
-## Not user hostile
-- Replacing the battery cells in the manufacturer provided battery is possible and not actively prevented.
+## Not owner hostile
+- Replacing the battery cells in the manufacturer provided battery yourself is possible and not actively prevented.
 - Using a generic battery as a range extender is possible and not actively prevented.
+- Replacing the motor, display or controller with a similar part yourself is possible and not actively restricted to dealers only.
+- If the above turns out not to be possible, I will settle for the solution where user hostility is easiest to circumvent.
 
 ## Capable of 70 km at 45km/h
 - Expected power consumption at 45 km/h should be under 20 Wh/km.
 - This means I need about 1.4 kWh of usable battery capacity: 70km * 20 Wh/km = 1400 Wh.
 
 ## Cheap to maintain
-- The motor is in the rear hub. Central motors die quickly.
+- I aim for 0.10€/km TOC over 28000km (5 years * 5600km/year).
+- Central motors die quickly at 45km/h and long distances, so I want a rear hub motor. 
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
 - The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
 - Keeping the battery in the 20-90% range will do wonders for battery life. That means I need about 1400/.07 Wh = 2000 Wh.
