@@ -1,8 +1,8 @@
 I want a speed pedelec that is:
 - [sufficiently legal](#sufficiently-legal)
 - [not user hostile](#not-user-hostile)
-- capable of doing 70 km at 45km/h
-- cheap to buy
+- [capable of 70 km at 45km/h](#capable-of-70-km-at-45km/h)
+- [cheap to buy](#cheap-to-buy)
 - [cheap to maintain](#cheap-to-maintain)
 
 ## Sufficiently legal
@@ -15,5 +15,6 @@ I want a speed pedelec that is:
 - Using a generic battery as a range extender is possible and not actively prevented.
 
 ## Cheap to maintain
+- The motor is in the rear hub. Central motors die quickly.
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
 - The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
