@@ -15,4 +15,4 @@ I want a speed pedelec that is:
 - Using a generic battery as a range extender is possible and not actively prevented.
 
 ## Cheap to maintain
-- The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to do the mechanical maintenance.
+- The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
