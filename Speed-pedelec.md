@@ -50,4 +50,6 @@ I want a speed pedelec that is:
 - bizbike brands: beaufort, genius, veloci, zübr (Kruisem, .be)
 - parallel connection of generic extender batteries
   - Several bikes with Alber Neodrives Z20RS allow parallel [generic extender batteries](https://www.pedelecforum.de/forum/index.php?threads/range-extender-fuer-neodrives-z20rs.94763/).
-  - With Bosch models, it's [more complicated](https://jacquesmattheij.com/long-range-ebike/), as usual. 
+  - With Bosch models, it's [more complicated](https://jacquesmattheij.com/long-range-ebike/), as usual.
+- leva-eu.com: light, electric vehicles trade association
+- federvelo vzw 
