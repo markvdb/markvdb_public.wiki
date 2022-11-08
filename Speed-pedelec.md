@@ -41,3 +41,4 @@ I want a speed pedelec that is:
 | Bulls | Green mover E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
 | Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
 | Grace | One | ~2000€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
+| AureusDrive | Power 45 | ~5000€ | | | | | | type approval scheduled for 202302 |
