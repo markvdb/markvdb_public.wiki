@@ -53,3 +53,19 @@ I want a speed pedelec that is:
   - With Bosch models, it's [more complicated](https://jacquesmattheij.com/long-range-ebike/), as usual.
 - leva-eu.com: light, electric vehicles trade association
 - federvelo vzw 
+
+## Motors
+- Alber Neodrive Z20RS
+  - does not block parallel generic battery connection to existing system
+- Bafang
+  - mostly unlocked
+  - hard to find EU type certified speed pedelecs with rear hub motor; some exceptions see above
+  - FOSS controller/display projects, like https://opensourceebike.github.io/
+- Bosch
+  - avoid like the plague
+  - DRM'ed from top to bottom
+- GoSwissDrive
+  - does not block parallel generic battery connection to existing system
+  - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
+- Tongsheng
+  - TSDZ2 most popular
