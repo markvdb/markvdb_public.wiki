@@ -44,4 +44,4 @@ I want a speed pedelec that is:
 | Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ new/1500€ 2nd hand | 2x 48V 825Wh Hailong, easy to recell | Bafang H series | Bafang | Bafang | none | |
 | Genius | Speed | ? | 48V 624Wh | Bafang H series | ? | ? | ? | found at samensterker.be | 
 | Grace | One | ~2000-2500€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
-| [Krigori](krigori.be) | Monza 2023 | 3570€ mrsp | 48V 840Wh removable | rear 500W ? | ? | ? | ? | sold out for 2023 |
+| [Krigori](krigori.be) | Monza 2023 | 3570€ mrsp | 48V 840Wh removable | rear 500W ? | ? | ? | ? | sold out for 2023; asked for clarification |
