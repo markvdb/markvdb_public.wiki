@@ -32,7 +32,7 @@ I want a speed pedelec that is:
 - Central motors die quickly at 45km/h and long distances, so I want a rear hub motor. 
 - The excellent [local non-profit bicycle repair shop](https://velo.be) should be able to maintain the mechanics.
 - The motor and electronics are simple, well-documented, and broadly available outside the dealer network.
-- Keeping the battery in the 20-90% range will do wonders for battery life. That means I ideally need about 1400/.07 Wh = 2000 Wh.
+- Keeping the battery in the 15-85% range will do wonders for battery life. That means I ideally need about 1400/.07 Wh = 2000 Wh.
 
 ## Candidates
 | brand | model | price | battery | motor | controller | display | bus | remarks |
