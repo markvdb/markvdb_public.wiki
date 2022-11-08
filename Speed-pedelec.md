@@ -40,5 +40,5 @@ I want a speed pedelec that is:
 | Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ new/1500€ 2nd hand | 2x 48V 825Wh Hailong, easy to recell | Bafang H series | Bafang | Bafang | none | |
 | Bulls | Green mover E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
 | Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
-| Grace | One | ~2000€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
+| Grace | One | ~2000-2500€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
 | AureusDrive | Power 45 | ~5000€ | 1200 Wh | | | | | type approval scheduled for 202302 |
