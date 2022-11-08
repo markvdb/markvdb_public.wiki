@@ -44,3 +44,4 @@ I want a speed pedelec that is:
 | Genius | Speed | ? | 48V 624Wh | Bafang H series | ? | ? | ? | found at samensterker.be | 
 | Grace | One | ~2000-2500€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
 | AureusDrive | Power 45 | ~5000€ | 1200 Wh | | | | | type approval scheduled for 202302 |
+| [Krigori](krigori.be) | Monza 2023 | 3570€ mrsp | 48V 840Wh removable | rear 500W ? | ? | ? | ? | sold out for 2023 |
