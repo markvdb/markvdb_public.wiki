@@ -60,7 +60,7 @@ I want a speed pedelec that is:
 - Bafang
   - mostly unlocked
   - hard to find EU type certified speed pedelecs with rear hub motor; some exceptions see above
-  - FOSS controller/display projects, like https://opensourceebike.github.io/
+  - FOSS controller/display projects, like https://opensourceebike.github.io/, concentrate mostly on mid-drive motors
 - Bosch
   - avoid like the plague
   - DRM'ed from top to bottom
@@ -68,4 +68,5 @@ I want a speed pedelec that is:
   - does not block parallel generic battery connection to existing system
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
 - Tongsheng
-  - TSDZ2 most popular
+  - TSDZ2 mid drive most popular
+  - large FOSS community
