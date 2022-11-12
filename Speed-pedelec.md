@@ -79,6 +79,12 @@ I want a speed pedelec that is:
   - Free FOC firmware for Lishui E-Bike-Controllers
 - VESC project
   - https://vesc-project.com
+  - https://github.com/vedderb/bldc
+  - PAS support added https://github.com/vedderb/bldc/pull/243
+- stlink v2 usb stick
+  - software debugging
+- ForumsController
+  - https://github.com/daenny/Arduino-Pedelec-Controller
 
 ## Go Swiss Drive bike bus protocol
 <quote>Mit dem Oszilloskop ist es einfach rausfinden, wie der Bike-Bus auf der elektrischen Ebene funktioniert. Es ist auf jeden Fall kein LIN-Bus, sondern viel einfacher.
