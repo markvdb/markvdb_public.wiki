@@ -37,7 +37,7 @@ I want a speed pedelec that is:
 ## Candidates
 | brand | model | price | battery | motor | controller | display | bus | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ~~AureusDrive~~ | ~~Power 45~~ | ~~ +-5000€~~ | ~~1200 Wh~~ | | | | | ~~type approval scheduled for 202302, extender possible~~ too expensive |
+| ~~AureusDrive~~ | ~~Power 45~~ | ~~+-5000€~~ | ~~1200 Wh~~ | | | | | ~~type approval scheduled for 202302, extender possible~~ too expensive |
 | Baladeur | ? | 2999€ | ? | Bafang 500W | ? | | | EAN 5430002630489 [hubo.be](https://www.hubo.be/nl/p/baladeur-speed-pedelec-achterwielmotor-maat-54-zwart/964278.html) |
 | Bulls | [Green mover E45 2012-2016](https://www.yumpu.com/de/document/view/51706224/bedienungsanleitung-e45-bulls-green-mover) | 950-2400€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
 | Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
