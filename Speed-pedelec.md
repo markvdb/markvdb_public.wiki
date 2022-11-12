@@ -39,11 +39,11 @@ I want a speed pedelec that is:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ~~AureusDrive~~ | ~~Power 45~~ | ~~+-5000€~~ | ~~1200 Wh~~ | | | | | ~~type approval 202302, extender possible~~ too expensive |
 | Baladeur | ? | 2999€ | ? | Bafang 500W | ? | | | EAN 5430002630489 [hubo.be](https://www.hubo.be/nl/p/baladeur-speed-pedelec-achterwielmotor-maat-54-zwart/964278.html) |
-| Bulls | [Green mover E45 2012-2016](https://www.yumpu.com/de/document/view/51706224/bedienungsanleitung-e45-bulls-green-mover) | 950-2400€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
-| Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | |
+| Bulls | [Green mover E45 2012-2016](https://www.yumpu.com/de/document/view/51706224/bedienungsanleitung-e45-bulls-green-mover) | 950-2400€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | motor EOL |
+| Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | motor EOL |
 | Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ new/1500€ 2nd hand | 2x 48V 825Wh Hailong, easy to recell | Bafang H series | Bafang | Bafang | none | |
 | [Genius](https://www.geniusbikes.be) | [Speed](https://www.samensterker.be/files/Techfiches-Genius-Speed-NL.pdf) | [1999](https://www.samensterker.be/genius-speed)/3570€ | 48V 624Wh | Bafang H 500W | ? | ? | ? | no more available? a bizbike.be brand | 
-| ~~Grace~~ | ~~One~~ | ~2000-2500€ 2nd hand + recelling | 48V 792Wh | Ultra Motor 1300W | ? | ? | can | Jacob Gnc (ebay) has controllers 48V MeanWell Netzteil |
+| ~~Grace~~ | ~~One~~ | ~~2000-2500€ 2nd hand + recelling~~ | ~~48V 792Wh~~ | ~~Ultra Motor 1300W~~ | ? | ? | ~~can~~ |  |
 | [Krigori](https://krigori.be) | [Monza 2023](https://krigori.be/product/monza/) | 3570€ mrsp | 48V 840Wh removable | Bafang BFCST 48V500W 700C(10)
  | ? | ? | ? | sold out for 2023; asked for clarification |
 
