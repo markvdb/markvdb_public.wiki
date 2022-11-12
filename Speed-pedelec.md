@@ -72,8 +72,16 @@ I want a speed pedelec that is:
   - TSDZ2 mid drive most popular
   - large FOSS community
 
+## FOSS  
+- EBiCS firmware
+  - https://github.com/EBiCS/EBiCS_Firmware
+  - Free FOC firmware for Lishui E-Bike-Controllers
+- VESC project
+  - https://vesc-project.com
+
 ## Go Swiss Drive bike bus protocol
 <quote>Mit dem Oszilloskop ist es einfach rausfinden, wie der Bike-Bus auf der elektrischen Ebene funktioniert. Es ist auf jeden Fall kein LIN-Bus, sondern viel einfacher.
 Im Prinzip wird die Busleitung vom Display über einen Pull-Up Widerstand auf einen bestimmten Spannungspegel gebracht. Wenn einer der Teilnehmer (Display, Motor, Akku) ein Bit mit dem Wert 1 senden will, zieht er die Busleitung für die Zeitdauer des Bits auf 0V.
 Die Daten werden über das altbekannte UART Protokoll mit den Parametern 9600 8n1 übertragen.
 Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlesen der Kommunikation. Zum Senden brauchst ein paar Bauteile mehr, Senden dass macht aber m.E. nur Sinn, wenn man das Display als Kommandogerät ersetzen wollte.</quote>
+
