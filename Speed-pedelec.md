@@ -64,7 +64,6 @@ I want a speed pedelec that is:
 - Bafang
   - mostly unlocked
   - hard to find EU type certified speed pedelecs with rear hub motor; some exceptions see above
-  - FOSS controller/display projects, like https://opensourceebike.github.io/, concentrate mostly on mid-drive motors
 - Bosch
   - avoid like the plague
   - DRM'ed from top to bottom
@@ -73,7 +72,8 @@ I want a speed pedelec that is:
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
 - Shengyi
 - Tongsheng
-  - TSDZ2 mid drive most popular
+  - unlocked
+  - TSDZ2 mid drive most popular, has FOSS firmware!
   - large FOSS community
 
 ## FOSS  
@@ -88,6 +88,7 @@ I want a speed pedelec that is:
   - software debugging
 - ForumsController
   - https://github.com/daenny/Arduino-Pedelec-Controller
+- https://opensourceebike.github.io/
 
 ## Go Swiss Drive bike bus protocol
 <quote>Mit dem Oszilloskop ist es einfach rausfinden, wie der Bike-Bus auf der elektrischen Ebene funktioniert. Es ist auf jeden Fall kein LIN-Bus, sondern viel einfacher.
