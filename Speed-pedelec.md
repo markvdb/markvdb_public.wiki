@@ -68,6 +68,7 @@ I want a speed pedelec that is:
 - GoSwissDrive
   - does not block parallel generic battery connection to existing system
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
+- Shengyi
 - Tongsheng
   - TSDZ2 mid drive most popular
   - large FOSS community
