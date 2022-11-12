@@ -42,7 +42,7 @@ I want a speed pedelec that is:
 | Belgocycle | Energy (2019) | 4399€ msrp | 48V 460.8Wh | Bafang Modest 48V 500W rear hub | ? | ? | ? | bizbike.be brand | 
 | Bulls | [Green mover E45 2012-2016](https://www.yumpu.com/de/document/view/51706224/bedienungsanleitung-e45-bulls-green-mover) | 950-2400€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | motor EOL |
 | Bulls | Outlaw E45 2012-2016 | 1000-2500€ 2nd hand | 36V 735Wh | Go Swiss 500-750W | Go Swiss | Go Swiss | Go Swiss bike bus | motor EOL |
-| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ new/1500€ 2nd hand | 2x 48V 825Wh Hailong, easy to recell | Bafang H series | Bafang | Bafang | none | |
+| Efos | [EE-sport](https://elektrischefiets-ebike-efos.nl/ee-sport-speed-bike) | 3800€ new/1500€ 2nd hand | 2x 48V 825Wh Hailong, easy to recell | Bafang H series | Bafang or Kunteng? | Bafang or Kunteng | uart? | |
 | [Genius](https://www.geniusbikes.be) | [Speed](https://www.samensterker.be/files/Techfiches-Genius-Speed-NL.pdf) | [1999](https://www.samensterker.be/genius-speed)/3570€ | 48V 624Wh | Bafang H 500W | ? | ? | ? | no more available? a bizbike.be brand | 
 | ~~Grace~~ | ~~One~~ | ~~2000-2500€ 2nd hand + recelling~~ | ~~48V 792Wh~~ | ~~Ultra Motor 1300W~~ | ? | ? | ~~can~~ |  |
 | Granville | e-performance | [1850€](https://www.2dehands.be/v/fietsen-en-brommers/elektrische-fietsen/m1836018271-a-vendre-velo-electrique-speed-pedelec-etat-impeccable) 2nd hand | 46 V 479Wh | Bafang BFCST 48V500W70C |  ? | Kingmeter SW-LCD | uart | motor easy to replace |
