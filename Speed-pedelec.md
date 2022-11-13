@@ -99,10 +99,14 @@ Die Daten werden über das altbekannte UART Protokoll mit den Parametern 9600 8n
 Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlesen der Kommunikation. Zum Senden brauchst ein paar Bauteile mehr, Senden dass macht aber m.E. nur Sinn, wenn man das Display als Kommandogerät ersetzen wollte.</quote>
 
 ## Bulls Green Mover E45
-- Battery can be revised to 1260Wh by ebikeaccu.nl.
+- Battery can be revised to 1260Wh by [ebikeaccu.nl](https://ebikeaccu.nl).
 
-## Battery diagnostics
-- Cycle analyst device.
+## Battery tech
+- Cycle analyst diagnostics device.
+- [nkon.nl](https://nkon.nl) has good quality invididual 18650 and 21700 cells.
+- [enerprof.de](https://enerprof.de) sells good quality generic batteries with bms and bluetooth for an interesting price.
+- [ebikeaccu.nl](https://ebikeaccu.nl) was (is?) a one-man shop (Cor) that knows what he is doing.
+- [heskon.nl](https://heskon.nl) is a large and well-reputed battery repair and recelling shop. Many websites are rebranding or resellers.
 
 ## Glossary
 - PAS: pedal assist sensor
