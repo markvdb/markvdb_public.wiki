@@ -64,6 +64,7 @@ I want a speed pedelec that is:
 | --- | ---|
 | $$\textcolor{red}{\text{Bergamont}}$$ |Bosch |
 | Cube |Bosch |
+| Delfi Speed One | Castle motor Cryo drive |
 | Diamant Zouma | Bosch |
 | Dutch ID | Bosch |
 | Flyer | own system |
