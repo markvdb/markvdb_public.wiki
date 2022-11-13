@@ -107,7 +107,7 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 - Cycle analyst diagnostics device.
 - [nkon.nl](https://nkon.nl) has good quality invididual 18650 and 21700 cells. They also sell batteries with u and z solder tags.
 - [enerprof.de](https://enerprof.de) sells good quality generic batteries with bms and bluetooth for an interesting price.
-- [ebikeaccu.nl](https://ebikeaccu.nl) was (is?) a one-man shop (Cor) that knows what he is doing.
+- [ebikeaccu.nl](https://ebikeaccu.nl) was (is?) a one-man shop (Cor Verkuil) that knows what he is doing.
 - [heskon.nl](https://heskon.nl) is a large and well-reputed battery repair and recelling shop. Many websites are rebranding or resellers.
 - [liofit.com](https://liofit.com) is a large and well-reputed battery repair and recelling shop. It will recell/repair some batteries that others won't touch.
 - [ebike-tuning.nl](https://web.archive.org/web/20190910135918/http://ebike-tuning.nl/2017/09/29/how-to-doe-het-zelf-elektrische-fiets-accu-van-lithium-18650-cellen/) has some good starting points for building your own battery. Note that the images might not load at first, but they are on archive.org! Might require some fiddling. **WARNING** Study, study, study before you attack this!
