@@ -101,7 +101,10 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 ## Bulls Green Mover E45
 - Battery can be revised to 1260Wh by [ebikeaccu.nl](https://ebikeaccu.nl).
 - Useful [speedpedelecreview thread](https://www.speedpedelecreview.com/forum/viewtopic.php?t=2190)
-- diy battery recelling price indication using pre-attached soldering tags: 100* [Samsung INR18650-35E 3450mAh - 8A with soldering lip](https://www.nkon.nl/samsung-inr18650-35e.html) = 480€; 200* = 900€ (20221113)
+- diy battery recelling price indication
+  - [Samsung INR18650-35E 3450mAh](https://www.nkon.nl/samsung-inr18650-35e.html) (20221113)
+    - with soldering lip: 480€/100pcs (1.242 kWh); 900€/200pcs (2.484 kWh)
+    - without soldering lip: 425€/100pcs; 790€/200pcs
 
 ## Battery tech
 - Cycle analyst diagnostics device.
