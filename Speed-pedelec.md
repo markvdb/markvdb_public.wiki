@@ -51,24 +51,50 @@ I want a speed pedelec that is:
 
 ## Random notes
 - bizbike brands: beaufort, genius, veloci, zübr (Kruisem, .be)
-- ludo brands: granville
-- parallel connection of generic extender batteries
-  - Several bikes with Alber Neodrives Z20RS allow parallel [generic extender batteries](https://www.pedelecforum.de/forum/index.php?threads/range-extender-fuer-neodrives-z20rs.94763/).
-  - With Bosch models, it's [more complicated](https://jacquesmattheij.com/long-range-ebike/), as usual.
-  - Bafang rear motors are usually not a problem.
+
 - leva-eu.com: light, electric vehicles trade association
 - federvelo vzw 
 
+## Speed pedelec brands
+
+| brand | motor |
+| --- | ---|
+| Bergamont |Bosch |
+| Cube |Bosch |
+| Diamant Zouma | Bosch |
+| Dutch ID | Bosch |
+| Flyer | own system |
+| Gazelle CityZen Speed T10/Medeo |Bosch|
+| Giant |Yamaha derivative |
+| Gudereit | Bosch |
+| HNF Nicolai | Bosch|
+| Kalkhoff | Bosch? |
+| Klever| own system|
+| Koga e-xlr8/pace | Bosch) |
+| Pegasus |Shimano mid motor |
+| Oxford | Bosch |
+| Qwic | own motor? |
+| Riese & Müller | Bosch |
+| Scott Silence Eride | Bosch |
+| Simplon | Bosch |
+| Sparta M9b/M11TI | Bosch |
+| Stevens E-Triton 45 | Bosch |
+| Stromer | own system |
+| Thompson SP-1 | Bosch |
+| Trek | Bosch |
+| Venturelli | Bosch |
+
+
 ## Motors
 - Alber Neodrive Z20RS
-  - does not block parallel generic battery connection to existing system
+  - allows [generic extender batteries](https://www.pedelecforum.de/forum/index.php?threads/range-extender-fuer-neodrives-z20rs.94763/) parallel to existing system
   - popular model: Kettler Velossi 2.0
 - Bafang
   - mostly unlocked
   - hard to find EU type certified speed pedelecs with rear hub motor; some exceptions see above
 - Bosch
   - avoid like the plague
-  - DRM'ed from top to bottom
+  - DRM'ed from top to bottom, see for example [Jacques Mattheij](https://jacquesmattheij.com/long-range-ebike/)
 - GoSwissDrive
   - does not block parallel generic battery connection to existing system
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
