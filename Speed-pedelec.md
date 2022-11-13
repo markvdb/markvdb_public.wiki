@@ -100,6 +100,7 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 
 ## Bulls Green Mover E45
 - Battery can be revised to 1260Wh by [ebikeaccu.nl](https://ebikeaccu.nl).
+- Useful [speedpedelecreview thread](https://www.speedpedelecreview.com/forum/viewtopic.php?t=2190)
 
 ## Battery tech
 - Cycle analyst diagnostics device.
