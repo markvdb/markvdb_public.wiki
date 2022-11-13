@@ -52,8 +52,11 @@ I want a speed pedelec that is:
 ## Random notes
 - bizbike brands: beaufort, genius, veloci, zübr (Kruisem, .be)
 
-- leva-eu.com: light, electric vehicles trade association
+- [leva-eu.com](https://leva-eu.com) light, electric vehicles trade association
 - federvelo vzw 
+- [Endless Sphere forums](https://endless-sphere.com/forums/)
+- [pedelecforum.de](https://www.pedelecforum.de)
+- [Speed Pedelec Review forum (nl)](https://www.speedpedelecreview.com/forum/)
 
 ## Speed pedelec brands
 
