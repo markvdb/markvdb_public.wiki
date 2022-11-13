@@ -98,5 +98,11 @@ Im Prinzip wird die Busleitung vom Display über einen Pull-Up Widerstand auf ei
 Die Daten werden über das altbekannte UART Protokoll mit den Parametern 9600 8n1 übertragen.
 Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlesen der Kommunikation. Zum Senden brauchst ein paar Bauteile mehr, Senden dass macht aber m.E. nur Sinn, wenn man das Display als Kommandogerät ersetzen wollte.</quote>
 
+## Bulls Green Mover E45
+- Battery can be revised to 1260Wh by ebikeaccu.nl.
+
+## Battery diagnostics
+- Cycle analyst device.
+
 ## Glossary
 - PAS: pedal assist sensor
