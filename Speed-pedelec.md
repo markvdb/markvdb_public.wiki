@@ -77,6 +77,7 @@ I want a speed pedelec that is:
   - unlocked
   - TSDZ2 mid drive most popular, has FOSS firmware!
   - large FOSS community
+- [pswpower](https://www.pswpower.com) is a seller with EU stock of Bafang and Tongsheng.
 
 ## FOSS  
 - EBiCS firmware
