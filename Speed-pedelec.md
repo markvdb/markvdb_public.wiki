@@ -107,6 +107,7 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 - [enerprof.de](https://enerprof.de) sells good quality generic batteries with bms and bluetooth for an interesting price.
 - [ebikeaccu.nl](https://ebikeaccu.nl) was (is?) a one-man shop (Cor) that knows what he is doing.
 - [heskon.nl](https://heskon.nl) is a large and well-reputed battery repair and recelling shop. Many websites are rebranding or resellers.
+- [liofit.com](https://liofit.com) is a large and well-reputed battery repair and recelling shop. It will recell/repair some batteries that others won't touch.
 
 ## Glossary
 - PAS: pedal assist sensor
