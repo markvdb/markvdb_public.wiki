@@ -113,4 +113,9 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 - [ebike-tuning.nl](https://web.archive.org/web/20190910135918/http://ebike-tuning.nl/2017/09/29/how-to-doe-het-zelf-elektrische-fiets-accu-van-lithium-18650-cellen/) has some good starting points for building your own battery. Note that the images might not load at first, but they are on archive.org! Might require some fiddling. **WARNING** Study, study, study before you attack this!
 
 ## Glossary
+- BMS: battery management system
+- HVC: high voltage cutoff (for battery)
+- LVC: low voltage cutoff (for battery)
 - PAS: pedal assist sensor
+
+
