@@ -98,6 +98,7 @@ I want a speed pedelec that is:
 - GoSwissDrive
   - does not block parallel generic battery connection to existing system
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
+  - discontinued 2020
 - Shengyi
 - Tongsheng
   - unlocked
