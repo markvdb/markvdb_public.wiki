@@ -59,7 +59,7 @@ I want a speed pedelec that is:
 
 | brand | motor |
 | --- | ---|
-| <div style="backgroundcolor: red">Bergamont</div> |Bosch |
+| <span style=“color:red;”> Bergamont</span> |Bosch |
 | Cube |Bosch |
 | Diamant Zouma | Bosch |
 | Dutch ID | Bosch |
