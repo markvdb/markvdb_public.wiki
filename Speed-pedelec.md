@@ -68,6 +68,7 @@ I want a speed pedelec that is:
 | Dutch ID | Bosch |
 | Flyer | own system |
 | Gazelle CityZen Speed T10/Medeo |Bosch|
+| Gepida Fastida | Bosch |
 | Giant |Yamaha derivative |
 | Gudereit | Bosch |
 | HNF Nicolai | Bosch|
