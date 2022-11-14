@@ -154,4 +154,9 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 - LVC: low voltage cutoff (for battery)
 - PAS: pedal assist sensor
 
+## Motor tech
+
+3 fasen. De magneten op de rotor zijn afwisselend N en Z geplaatst. Elke spoel zal dus elke magneet "aantrekken" en "wegduwen". De stroom door de spoel moet dus van polariteit wisselen, dus wisselspanning. Die wisselspanning kan als positieve en negatieve blokken of als sinus (afh van de controller) aan de spoelen aangeboden worden. De controller heeft dus minimaal 6 FET's om de 3 fasen aan te sturen. 1 voor elke helft van de wisselspanning/fase. Meerdere FET's parallel is meer max stroom/koppel.
+De hall sensoren zijn er inderdaad om de positie van de motor tov de magneten te kennen bij stilstand. Als de motor draait is de back EMF voldoende om te weten wat de positie is, zo is het principe van de "sensorless" controller. De frequentie van de wisselspanning icm het aantal poolparen van de motor bepaald het toerental en dus de snelheid.
+
 
