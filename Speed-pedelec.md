@@ -173,3 +173,6 @@ Als de transistor nu niet geleid veranderd er aan het TMM signaal niets, de coll
 Wil je snellere of langzamere reactie ifv snelheid verander dan de basis weerstand, R< = sneller, R> = langzamere reactie."
 
 ![slowing down to 25km/h](https://www.speedpedelecreview.com/forum/download/file.php?id=13114)
+
+## Hall sensors
+- https://www.speedpedelecreview.com/forum/viewtopic.php?p=102006#p102006
