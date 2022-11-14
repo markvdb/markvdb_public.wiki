@@ -159,4 +159,17 @@ Zwei Widerstände und ein USB-Seriell Konverter mit TTL-Pegel reicht zum Mitlese
 3 fasen. De magneten op de rotor zijn afwisselend N en Z geplaatst. Elke spoel zal dus elke magneet "aantrekken" en "wegduwen". De stroom door de spoel moet dus van polariteit wisselen, dus wisselspanning. Die wisselspanning kan als positieve en negatieve blokken of als sinus (afh van de controller) aan de spoelen aangeboden worden. De controller heeft dus minimaal 6 FET's om de 3 fasen aan te sturen. 1 voor elke helft van de wisselspanning/fase. Meerdere FET's parallel is meer max stroom/koppel.
 De hall sensoren zijn er inderdaad om de positie van de motor tov de magneten te kennen bij stilstand. Als de motor draait is de back EMF voldoende om te weten wat de positie is, zo is het principe van de "sensorless" controller. De frequentie van de wisselspanning icm het aantal poolparen van de motor bepaald het toerental en dus de snelheid.
 
+## Downgrading a speed pedelec
+"Ik heb net gebeld met de technische afdeling van de RDW. Uitgelegd dat ik wilde weten wat ik moet doen als ik een Speed-pedelec begrens op 25 km/uur en hem wil laten registreren als E-bike. GEEN ENKEL PROBLEEM! Ik moet dan gewoon een keuring aanvragen voor een bromfietskeuring wegens aanpassing van het voertuig. Daarvoor moet je naar het keuringsstation van de RDW en wordt beoordeeld of de fiets inderdaad stopt met ondersteunen bin 25 km/uur. Vervolgens vervalt het kenteken en thats it.
 
+Ik heb ook een manier gevonden om de fiets te begrenzen, zonder in te hoeven grijpen in de software. Een relaistje dat frequentieafhankelijk wordt aangestuurd en parallel aan de remsensor komt. De pulsen ontleen je daarbij aan de stroompulsen in voedingsdraden naar de motor. Het schakelpunt stel je in bij de frequentie bij 25 km/uur. De fiets merkt er niets van en voor Stromer blijft het een legale S-pedelec."
+
+"Los uit de pols...
+Bij gebruik NPN transistor:
+- Verbind de uitgang van de TMM via een diode aan de collector (om te vermijden dat het TMM signaal hoger wordt door de collectorweerstand). Anode aan sensor en kathode aan collector.
+- Stel de transistor zo in (weerstandsdeler aan de basis) dat die pas begint te geleiden bij jou gewenste snelheid/spanning/duty cycle.
+- Bepaal de emitterweerstand ifv de minimum spanning die je wenst (icm de collector weerstand want samen bepalen ze de max stroom door de transistor), houd rekening met de spanningsval over de diode (0,5 à 0,7V) + collector/emitter overgang van de transistor als die geleid (0,1 à 0,5V afh van Ice).
+Als de transistor nu niet geleid veranderd er aan het TMM signaal niets, de collector is hoog en de diode van/naar de TMM spert. Pas als er geleiding is zal het signaal naar beneden getrokken worden met minder tot geen ondersteuning als gevolg.
+Wil je snellere of langzamere reactie ifv snelheid verander dan de basis weerstand, R< = sneller, R> = langzamere reactie."
+
+![slowing down to 25km/h](https://www.speedpedelecreview.com/forum/download/file.php?id=13114)
