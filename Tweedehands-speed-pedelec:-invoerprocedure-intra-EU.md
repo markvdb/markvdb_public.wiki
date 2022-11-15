@@ -2,6 +2,8 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - in de EU gekocht
 - twwedehands
 - met Europese typegoedkeuring (rubriek K op buitenlands inschrijvingsbewijs)
+- zonder gashendel
+- zonder verzekeringsplicht voor gebruik in België
 - per 20221115
 
 ## Stappen
