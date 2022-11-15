@@ -1,5 +1,5 @@
 Volgende procedure is enkel van toepassing op een speedpedelec:
-- in de EU gekocht
+- in Nederland gekocht
 - tweedehands
 - met Europese typegoedkeuring (rubriek K op buitenlands inschrijvingsbewijs)
 - zonder gashendel
@@ -7,7 +7,20 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - per 20221115
 
 ## Stappen
-- verkoper: gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
+- verkoper:
+  - rdw-kantoor, NL: speed pedelec aanmelden voor uitvoer & afmelden [bron](https://www.wijkopenautos.nl/auto-verkoop/auto-verkopen-aan-buitenlander/)
+    - !enkel op werkdagen van 08-17u!
+    - meenemem:
+      - tenaamstellingsbewijs deel 1b
+      - overschrijvingsbewijs of kentekencard met tenaamstellingscode
+      - kentekenplaat
+      - legitimatiebewijs of paspoort
+    - kostprjs: 9.98€
+    - terugkrijgen:
+      - vrijwaringsbewijs
+      - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
+      - paperen kentekenbewjs deel II
+- van verkoper te krijgen: gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
 - myminfin.be:
   - aanmelden met eid
   - douane: vignet 705 aanvragen
