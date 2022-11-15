@@ -11,6 +11,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - myminfin.be:
   - aanmelden met eid
   - douane: vignet 705 aanvragen
+    - vereist uploaden gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
 - div:
   - webdiv niet beschikbaar voor tweedehands speed pedelec
   - **fysiek** [roze formulier “aanvraag tot inschrijving”](https://mobilit.belgium.be/sites/default/files/resources/files/aanvraag_tot_inschrijving_van_een_bromfiets_of_lichte_vierwieler.pdf) ophalen bij div-kantoor of verzekeraar
