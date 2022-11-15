@@ -21,6 +21,6 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
       - welke bijlagen zijn hierbij nodig?
       - welke bijlagen moeten origineel zijn? voor welke volstaat een kopie?
 - div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op
-   - kostprijs: 30€
+   - kostprijs: 30€ (spoedprocedure 80€)
    - betaling bij levering: cash of via smartphone
    - betaling bij afhalen in postpunt: cash of bancontact
