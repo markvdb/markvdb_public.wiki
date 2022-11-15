@@ -2,6 +2,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - in de EU gekocht
 - twwedehands
 - met Europese typegoedkeuring (rubriek K op buitenlands inschrijvingsbewijs)
+- per 20221115
 
 ## Stappen
 - verkoper: gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
