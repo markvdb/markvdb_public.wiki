@@ -55,7 +55,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - afdruk vignet e705 douane
     - kopie gelijkvormigheidsattest/CoC (.nl = CvO, certificaat van overeenstemming)
 - afspraak maken bij div-kantoor en afgeven
-- div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op
+- div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op D+1
  - kostprijs: 30€ (spoedprocedure 80€)
  - betaling bij levering door postbode: cash of via smartphone
  - betaling bij afhalen in postpunt: cash of bancontact
