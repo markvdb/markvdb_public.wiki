@@ -14,10 +14,11 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - overschrijvingsbewijs of kentekencard met tenaamstellingscode
     - kentekenplaat
     - legitimatiebewijs of paspoort
-  - kostprijs via rdw-balie of rdw-kantoor: 10.30€; kostprijs via exportbedrijf vrij door hen te bepalen
+  - kostprijs:
+    - via rdw-balie of rdw-kantoor: 10.30€
+    - via exportbedrijf vrij door hen te bepalen
   - TODO:
-    - Hoeveel rekenen exportbedrijven aan?
-    - Wanneer zijn ze beschikbaar?
+    - openingsuren exportbedrijven voor aanmelden uitvoer & afmelden?
   - terugkrijgen van RdW:
     - vrijwaringsbewijs
     - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
