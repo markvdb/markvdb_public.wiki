@@ -24,7 +24,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - terugkrijgen:
       - vrijwaringsbewijs
       - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
-      - paperen kentekenbewjs deel II
+      - papieren kentekenbewijs deel II
 - van verkoper te krijgen: gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
 - myminfin.be:
   - aanmelden met eid
