@@ -47,12 +47,17 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
   - verwacht volledige stilte aan de lijn en om de minuut of zo "Gelieve aan de lijn te blijven. U wordt zo snel mogelijk geholpen."
     - 1e maal 20 minuten gewacht, en na 10 seconden met iemand aan de lijn van de telefoon gegooid
 - online inschrijven("webdiv") niet beschikbaar voor tweedehands speed pedelec
-- **fysiek** [roze formulier “aanvraag tot inschrijving”](https://mobilit.belgium.be/sites/default/files/resources/files/aanvraag_tot_inschrijving_van_een_bromfiets_of_lichte_vierwieler.pdf) ophalen bij div-kantoor of verzekeraar
-  - TODO wordt ook de afgedrukte pdf aanvaard?
-- formulier invullen en opsturen of afgeven bij div-kantoor
-  - TODO:
-    - welke bijlagen nodig?
-    - welke bijlagen moeten origineel zijn? voor welke volstaat een kopie?
+- formulier “aanvraag tot inschrijving”](https://mobilit.belgium.be/sites/default/files/resources/files/aanvraag_tot_inschrijving_van_een_bromfiets_of_lichte_vierwieler.pdf)
+  - afdrukken
+  - invullen waar mogelijk:
+    - logische vakken
+    - vak X15: enkel trapondersteuning aankruisen
+    - vak X10, X11, X12, X14, W en Z: niets invullen
+  - vereiste bijlagen:
+    - origineel Nederlands inschrijvingsbewijs (.nl = kentekenbewijs)
+    - afdruk vignet e705 douane
+    - kopie gelijkvormigheidsattest/CoC (.nl = CvO, certificaat van overeenstemming)
+- afspraak maken bij div-kantoor en afgeven
 - div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op
  - kostprijs: 30€ (spoedprocedure 80€)
  - betaling bij levering door postbode: cash of via smartphone
