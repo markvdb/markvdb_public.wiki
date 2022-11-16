@@ -24,7 +24,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
       - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
       - papieren kentekenbewijs deel II
 - van verkoper te krijgen:
-  - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest)
+  - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest/CoC)
   - kentekenbewijs (.be = inschrijvingsbewijs)
   - ondertekend aankoopcontract
 - myminfin.be:
