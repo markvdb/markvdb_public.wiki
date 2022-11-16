@@ -25,7 +25,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - van verkoper of rdw te krijgen:
   - origineel vrijwaringsbewijs (kopie maken voor eigenaar of vice versa)
   - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest/CoC)
-  - tenaamstallingsbewijs deel 1b of kentekencard met hoekje afgeknipt
+  - tenaamstellingsbewijs deel 1b of kentekencard met hoekje afgeknipt
   - kentekenbewijs deel II op mijn naam (.be = inschrijvingsbewijs)
   - ondertekend exemplaar aankoopcontract
 
