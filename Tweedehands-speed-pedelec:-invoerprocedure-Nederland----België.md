@@ -12,8 +12,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - TODO:
       - mag ik dit na ondertekening van het verkoopcontract zelf doen als Belg met domicilie in België, of mag enkel de verkoper dit?
       - enkel erkend exportbedrijf in de buurt; wil dat mij helpen? extra kosten?
-    - Opgepast! rdw zelf enkel op werkdagen van 08-17u
-      - TODO: hebben exportbedrijven soepeler openingsuren?
+      - rdw is zelf enkel op werkdagen van 08-17u. Hebben exportbedrijven soepeler openingsuren? Als ze me al kunnen/willen helpen...
     - meenemen:
       - tenaamstellingsbewijs deel 1b
       - overschrijvingsbewijs of kentekencard met tenaamstellingscode
