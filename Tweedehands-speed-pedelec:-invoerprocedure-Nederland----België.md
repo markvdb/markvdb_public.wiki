@@ -15,7 +15,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
       - enkel erkend exportbedrijf in de buurt; wil dat mij helpen? extra kosten?
     - Opgepast! rdw zelf enkel op werkdagen van 08-17u
       - TODO: hebben exportbedrijven soepeler openingsuren?
-    - meenemem:
+    - meenemen:
       - tenaamstellingsbewijs deel 1b
       - overschrijvingsbewijs of kentekencard met tenaamstellingscode
       - kentekenplaat
