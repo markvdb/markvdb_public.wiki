@@ -18,7 +18,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
       - overschrijvingsbewijs of kentekencard met tenaamstellingscode
       - kentekenplaat
       - legitimatiebewijs of paspoort
-    - kostprjs: 9.98€
+    - kostprjs: 10.30€
     - terugkrijgen:
       - vrijwaringsbewijs
       - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
