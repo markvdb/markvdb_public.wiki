@@ -40,13 +40,9 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - vignet e705 afdrukken
 
 ### DIV: voertuig inschrijven
--  telefonische hulp van dienst inschrijving voertuigen: +32 2 277 30 50 
-  - keuzemenu 1 voor Nederlands
-  - keuzemenu 8 voor spreken met een medewerker
-  - keuzemenu 2
-  - verwacht volledige stilte aan de lijn en om de minuut of zo "Gelieve aan de lijn te blijven. U wordt zo snel mogelijk geholpen."
-    - 1e maal 20 minuten gewacht, en na 10 seconden met iemand aan de lijn van de telefoon gegooid
+
 - online inschrijven("webdiv") niet beschikbaar voor tweedehands speed pedelec
+
 - formulier “aanvraag tot inschrijving”](https://mobilit.belgium.be/sites/default/files/resources/files/aanvraag_tot_inschrijving_van_een_bromfiets_of_lichte_vierwieler.pdf)
   - afdrukken
   - invullen waar mogelijk:
@@ -62,3 +58,10 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
  - kostprijs: 30€ (spoedprocedure 80€)
  - betaling bij levering door postbode: cash of via smartphone
  - betaling bij afhalen in postpunt: cash of bancontact
+
+-  telefonische hulp van dienst inschrijving voertuigen: +32 2 277 30 50 
+  - keuzemenu 1 voor Nederlands
+  - keuzemenu 8 voor spreken met een medewerker
+  - keuzemenu 2
+  - verwacht volledige stilte aan de lijn en om de minuut of zo "Gelieve aan de lijn te blijven. U wordt zo snel mogelijk geholpen."
+    - 1e maal 20 minuten gewacht, en na 10 seconden met iemand aan de lijn van de telefoon gegooid
