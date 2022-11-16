@@ -25,7 +25,10 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
       - vrijwaringsbewijs
       - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
       - papieren kentekenbewijs deel II
-- van verkoper te krijgen: gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
+- van verkoper te krijgen:
+  - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest)
+  - kentekenbewijs (.be = inschrijvingsbewijs)
+  - ondertekend aankoopcontract
 - myminfin.be:
   - aanmelden met eid
   - douane: vignet 705 aanvragen
