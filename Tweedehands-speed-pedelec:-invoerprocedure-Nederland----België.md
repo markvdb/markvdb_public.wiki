@@ -32,7 +32,11 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 ### In België
 - bij de douane vignet 705 aanvragen
   - aanmelden op myminfin.be met eid
-  - vereist uploaden gelijkvormigheidsattest, kentekenbewijs, ondertekend aankoopcontract
+  - uploaden:
+    - gelijkvormigheidsattest
+    - inschrijvingsbewijs (.nl = kentekenbewijs)
+    - ondertekend aankoopcontract
+  - wachten op bericht
   - vignet e705 afdrukken
 - inschrijven bij de div:
   - webdiv niet beschikbaar voor tweedehands speed pedelec
