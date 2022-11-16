@@ -62,7 +62,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - bij levering door postbode: cash of via smartphone
     - bij afhalen in postpunt: cash of bancontact
 
-- telefonische hulp van dienst inschrijving voertuigen: +32 2 277 30 50 
+- telefonische hulp dienst inschrijving voertuigen: +32 2 277 30 50 
   - keuzemenu 1 voor Nederlands
   - keuzemenu 8 voor spreken met een medewerker
   - keuzemenu 2
