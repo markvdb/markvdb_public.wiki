@@ -7,12 +7,11 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - per 20221115
 
 ## Stappen
-- in Nederland:
+- in Nederland, samen met de koper:
   - voertuig aanmelden voor uitvoer & afmelden bij rdw: balie, keuringsstation of erkend exportbedrijf ([bron](https://www.rdw.nl/particulier/voertuigen/brommer/invoeren-en-exporteren/brommer-exporteren))
     - TODO:
-      - mag ik dit na ondertekening van het verkoopcontract zelf doen als Belg met domicilie in België, of mag enkel de verkoper dit?
-      - enkel erkend exportbedrijf in de buurt; wil dat mij helpen? extra kosten?
-      - rdw is zelf enkel op werkdagen van 08-17u. Hebben exportbedrijven soepeler openingsuren? Als ze me al kunnen/willen helpen...
+      - enkel erkend exportbedrijven in de buurt en geen rdw-balie of -kantoor; willen die helpen? extra kosten?
+      - Wanneer is de rdw-exportfunctie in de exportbedrijven toegankelijk? rdw zelf enkel op werkdagen van 08-17u...
     - meenemen:
       - tenaamstellingsbewijs deel 1b
       - overschrijvingsbewijs of kentekencard met tenaamstellingscode
@@ -22,7 +21,7 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - terugkrijgen:
       - vrijwaringsbewijs
       - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
-      - papieren kentekenbewijs deel II
+      - papieren kentekenbewijs deel II op mijn naam
 - van verkoper of rdw te krijgen:
   - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest/CoC)
   - kentekenbewijs (.be = inschrijvingsbewijs)
