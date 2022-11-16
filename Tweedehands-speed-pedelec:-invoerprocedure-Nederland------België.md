@@ -18,17 +18,17 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - via rdw-balie of rdw-kantoor: 10.30€
     - via exportbedrijf vrij door hen te bepalen
   - TODO:
-    - openingsuren exportbedrijven voor aanmelden uitvoer & afmelden?
-  - terugkrijgen van RdW:
-    - vrijwaringsbewijs
-    - tenaamstellingsbewijs deel 1b of kentekencard (met hoekje afgeknipt)
-    - papieren kentekenbewijs deel II op mijn naam
-- van verkoper of rdw te krijgen:
-  - origineel vrijwaringsbewijs (kopie maken voor eigenaar of vice versa)
-  - CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest/CoC)
-  - tenaamstellingsbewijs deel 1b of kentekencard met hoekje afgeknipt
-  - kentekenbewijs deel II op mijn naam (.be = inschrijvingsbewijs)
-  - ondertekend exemplaar aankoopcontract
+    - exportbedrijven voor aanmelden uitvoer & afmelden:
+      - openingsuren
+      - adressen
+  - documenten terugkrijgen van exportbedrijf:
+    - verkoper: vrijwaringsbewijs
+    - koper: origineel tenaamstellingsbewijs deel 1b (.be= inschrijvingsbewijs) of kentekencard met hoekje afgeknipt
+    - koper: origineel papieren kentekenbewijs (.be= inschrijvingsbewijs) deel II op naam koper
+- koper krijgt van verkoper:
+  - (nodig?) kopie vrijwaringsbewijs
+  - origineel CvO (certificaat van overeenstemming, .be=gelijkvormigheidsattest/CoC)
+  - origineel ondertekend exemplaar aankoopcontract
 
 ### In België
 ### Douane: vignet 705 aanvragen
@@ -55,14 +55,15 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - afdruk vignet e705 douane
     - kopie gelijkvormigheidsattest/CoC (.nl = CvO, certificaat van overeenstemming)
 - afspraak maken bij div-kantoor en afgeven
+  - opsturen kan ook, maar houdt risico in: origineel inschrijvingsbewijs opsturen met de post!
 - div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op D+1
- - kostprijs: 30€ (spoedprocedure 80€)
- - betaling bij levering door postbode: cash of via smartphone
- - betaling bij afhalen in postpunt: cash of bancontact
+  - kostprijs: 30€ (spoedprocedure 80€)
+  - betaling:
+    - bij levering door postbode: cash of via smartphone
+    - bij afhalen in postpunt: cash of bancontact
 
 -  telefonische hulp van dienst inschrijving voertuigen: +32 2 277 30 50 
   - keuzemenu 1 voor Nederlands
   - keuzemenu 8 voor spreken met een medewerker
   - keuzemenu 2
-  - verwacht volledige stilte aan de lijn en om de minuut of zo "Gelieve aan de lijn te blijven. U wordt zo snel mogelijk geholpen."
-    - 1e maal 20 minuten gewacht, en na 10 seconden met iemand aan de lijn van de telefoon gegooid
+  - verwacht stilte aan de lijn en elke +-30 seconden "Gelieve aan de lijn te blijven. U wordt zo snel mogelijk geholpen.", wachttijd +- 20 minuten
