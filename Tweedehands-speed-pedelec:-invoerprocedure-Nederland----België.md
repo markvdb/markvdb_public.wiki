@@ -7,9 +7,13 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 - per 20221115
 
 ## Stappen
-- verkoper:
-  - rdw-kantoor, NL: speed pedelec aanmelden voor uitvoer & afmelden [bron](https://www.wijkopenautos.nl/auto-verkoop/auto-verkopen-aan-buitenlander/)
-    - !enkel op werkdagen van 08-17u!
+- in Nederland:
+  - voertuig aanmelden voor uitvoer & afmelden bij rdw: balie, keuringsstation of erkend exportbedrijf
+    - TODO:
+      - mag ik dit zelf doen, of enkel de verkoper?
+      - niets in de buurt; wil zo'n exportbedrijf mij daarmee helpen? extra kosten?
+    -  [bron](https://www.rdw.nl/particulier/voertuigen/auto/invoeren-exporteren-doorvoeren/auto-exporteren)
+    - Opgepast! rdw zelf enkel op werkdagen van 08-17u! (exportbedrijven mogelijk vaker)
     - meenemem:
       - tenaamstellingsbewijs deel 1b
       - overschrijvingsbewijs of kentekencard met tenaamstellingscode
