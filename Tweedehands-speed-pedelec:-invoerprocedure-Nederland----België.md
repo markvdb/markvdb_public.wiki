@@ -8,10 +8,9 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
 
 ## Stappen
 - in Nederland:
-  - voertuig aanmelden voor uitvoer & afmelden bij rdw: balie, keuringsstation of erkend exportbedrijf ([bron](https://www.rdw.nl/particulier/voertuigen/auto/invoeren-exporteren-doorvoeren/auto-exporteren))
+  - voertuig aanmelden voor uitvoer & afmelden bij rdw: balie, keuringsstation of erkend exportbedrijf ([bron](https://www.rdw.nl/particulier/voertuigen/brommer/invoeren-en-exporteren/brommer-exporteren))
     - TODO:
-      - geldt deze procedure ook exact zo voor een speed pedelec?
-      - mag ik dit zelf doen als Belg met domicilie in België, of enkel de verkoper?
+      - mag ik dit na ondertekening van het verkoopcontract zelf doen als Belg met domicilie in België, of mag enkel de verkoper dit?
       - enkel erkend exportbedrijf in de buurt; wil dat mij helpen? extra kosten?
     - Opgepast! rdw zelf enkel op werkdagen van 08-17u
       - TODO: hebben exportbedrijven soepeler openingsuren?
