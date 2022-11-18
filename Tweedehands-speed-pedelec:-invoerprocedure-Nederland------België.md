@@ -51,11 +51,11 @@ Volgende procedure is enkel van toepassing op een speedpedelec:
     - vak X15: enkel trapondersteuning aankruisen
     - vak X10, X11, X12, X14, W en Z: niets invullen
   - vereiste bijlagen:
-    - origineel Nederlands inschrijvingsbewijs (.nl = kentekenbewijs)
-    - afdruk vignet e705 douane
-    - kopie gelijkvormigheidsattest/CoC (.nl = CvO, certificaat van overeenstemming)
-- afspraak maken bij div-kantoor en afgeven
-  - opsturen kan ook, maar houdt risico in: origineel inschrijvingsbewijs opsturen met de post!
+    - **origineel** inschrijvingsbewijs (.nl = kentekenbewijs)
+    - (aangeraden) afdruk vignet e705 douane, ook al krijgt DIV dat elektronisch toegestuurd
+    - (aangeraden) kopie gelijkvormigheidsattest/CoC (.nl = CvO, certificaat van overeenstemming, "niet verplicht, maar kan de identificatie vergemakkelijken")
+- (aangeraden) afspraak maken bij div-kantoor en afgeven
+- opsturen kan ook, maar origineel inschrijvingsbewijs opsturen met de post = risico!
 - div stuurt inschrijvingsbewijs (2* 1/2 A4) en nummerplaat (10* 12cm) per post op D+1
   - kostprijs: 30€ (spoedprocedure 80€)
   - betaling:
