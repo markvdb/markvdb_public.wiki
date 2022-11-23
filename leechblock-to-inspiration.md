@@ -6,7 +6,7 @@
 - have breakfast
 - write thoughts for the day: what am I grateful for, what am I excited about today, what are my priorities today
 - walk or cycle to the office
-- switch of phone, chat, email and for up to three hours of work without interruptions. Educate any colleagues about your mode of operation.
+- switch off phone, chat, email and for up to three hours of work without interruptions. Educate any colleagues about your mode of operation.
 - batch reply to email and voice messages
 - go for a walk at luch
 - if possible, eat a healthy lunch salad together with someone
