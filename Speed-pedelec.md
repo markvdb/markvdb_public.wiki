@@ -100,6 +100,8 @@ I want a speed pedelec that is:
 - Bosch
   - avoid like the plague
   - DRM'ed from top to bottom, see for example [Jacques Mattheij](https://jacquesmattheij.com/long-range-ebike/)
+- Dapu
+  - supposedly fairly open
 - GoSwissDrive
   - does not block parallel generic battery connection to existing system
   - no antifeatures whatsoever in some systems; example: Bulls Green Mover until ~2016 edition
