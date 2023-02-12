@@ -47,7 +47,7 @@ I want a speed pedelec that is:
 | ~~Grace~~ | ~~One~~ | ~~2000-2500€ 2nd hand + recelling~~ | ~~48V 792Wh~~ | ~~Ultra Motor 1300W~~ | ? | ? | ~~can~~ |  |
 | Granville | [e-performance](https://docplayer.nl/13959645-Intro-nogmaals-hartelijk-dank-voor-de-aanschaf-van-de-granville-e-performance.html) [2016](https://2016.granvillebikes.com/e-bikes.html) | [1200€](https://www.troc-velo.be/velo-loisirs-velo-electrique-granville-e-performance-1-1-183792.htm) [1850€](https://www.2dehands.be/v/fietsen-en-brommers/elektrische-fietsen/m1836018271-a-vendre-velo-electrique-speed-pedelec-etat-impeccable) 2nd hand | 46 V 479Wh | Bafang BFCST 48V500W70C |  ? | Kingmeter SW-LCD | uart | 2002/24 approval; motor easy to replace |
 | [Krigori](https://krigori.be) | [Monza 2023](https://krigori.be/product/monza/) | 3570€ mrsp | 48V 840Wh removable | Bafang BFCST 48V500W 700C(10) | ? | ? | ? | sold out for 2023; asked for clarification |
-| [Stella] | [Gualtiero 9V] | [1350€](https://www.becycled.be/nl/fietsen/tweedehands/hybride-fietsen/stella/stella-gualtiero-speedpedelec-54503.html) | [1350€](https://www.becycled.be/nl/fietsen/tweedehands/hybride-fietsen/stella/stella-gualtiero-speedpedelec-54503.html) 2nd hand | Bafang/8fun CST 48V 500W | ? | Kingmeter SW-LCD | ? | frame battery | 
+| [Stella] | [Gualtiero 9V] | [1350€](https://www.becycled.be/nl/fietsen/tweedehands/hybride-fietsen/stella/stella-gualtiero-speedpedelec-54503.html) 2nd hand| 48V 418Wh 39*2.9Ah*3.7V 18650 | Bafang/8fun CST 48V 500W | ? | Kingmeter SW-LCD | uart? | frame battery | 
 
 ## Random notes
 - bizbike brands: beaufort, genius, veloci, zübr (Kruisem, .be)
