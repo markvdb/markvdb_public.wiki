@@ -30,3 +30,11 @@ https://www.paramo-clothing.de/en-eu/explore-range/product/mens-cascada-waterpro
 - YKK Aquaseal zip: waterdicht, duurder
 - RiRi waterproof zip: veel minder courant
 - https://blogpackinglight.wordpress.com/2013/07/29/zips-fashion-before-function/
+
+## Alternatief
+- waxed cotton jacket
+  - https://en.wikipedia.org/wiki/Waxed_cotton
+  - https://www.instructables.com/Tincloth/
+  - https://en.wikipedia.org/wiki/Oilskin
+- nadeel: niet voor op de fiets, ademt niet genoeg
+- voordeel: vlot zelf herstelbaar en onderhoudbaar
