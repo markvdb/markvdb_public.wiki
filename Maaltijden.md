@@ -48,3 +48,17 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | aardappelen bio | 250g | |
 | kruiden | naar smaak | 0.1€ |
 | TOTAAL | | |
+
+## Mujadarra
+| ingrediënt | hoeveelheid | prijs | opmerking |
+| ---------- | ----------- | ----- | ----------|
+| linzen | 300 ml | 0.95€ |
+| rijst | 200 ml | 0.35€ | niet als je rijst van 7€/kg gebruikt |
+| komijn, koriander of munt | naar smaak | 0.1€|
+| ajuin | 1 grote/2 kleine | 0.2€ |
+| olijfolie | 90ml | 0.55€ | mengen met koolzaadolie voor lagere prijs | 
+| TOTAAL | 2.15€ |
+
+- wordt traditioneel opgediend met een beetje yoghurt
+- wat peterselie, zout, peper en look in de yoghurt is lekker...
+
