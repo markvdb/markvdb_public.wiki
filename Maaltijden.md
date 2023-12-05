@@ -9,6 +9,7 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 | rode biet/feta-slaatje, humus, patatjes| 30 min | 3.25€ |
 | notenburger, slaatje, pasta |
 | veggie samosa |
+| wortelet linzenburger | 15 minuten | 1€ |
 
 ## Spinaziequiche
 
@@ -62,3 +63,15 @@ Goedkope, gezonde vegetarische maaltijden die ook nog eens redelijk snel klaar t
 - wordt traditioneel opgediend met een beetje yoghurt
 - wat peterselie, zout, peper en look in de yoghurt is lekker...
 
+## Wortelet linzenburger
+voor 2 personen
+
+| ingrediënt | hoeveelheid | prijs | opmerking |
+| ---------- | ----------- | ----- | ----------|
+| linzenburger | 200g | 0.2€ | zelfgemaakt |
+| wortel | 150g | 0.15€ | zelf raspen |
+| paprika | 1 | 0.4€ | 0.135g * 2.99€/kg |
+| zonnebloemolie | 1 eetlepel | 0.03€ |
+| eieren | 5 | 1.04€ | colruyt scharrelei |
+| rode ajuin | 1 | 0.1€ | colruyt |
+| TOTAAL | 1.92€|
