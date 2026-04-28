@@ -1,0 +1,2 @@
+- toner: TN2210 (~1200p), TN2220(~2600p) or compatible
+- drum: DR2200 (~12000p, European market; US equivalent DR420)
