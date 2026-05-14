@@ -1,1 +1,2 @@
+- [Exit, Voice, and Loyalty](https://en.wikipedia.org/wiki/Exit%2C_Voice%2C_and_Loyalty), Albert Hirschman
 - The information diet: a case for conscious consumption, Clay Johnson, ed. O'Reilly, ISBN 978-1449304683
