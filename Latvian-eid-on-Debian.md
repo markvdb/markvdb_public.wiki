@@ -54,12 +54,10 @@ sudo apt update && sudo apt install -y firefox-esr
 - Exit the container
 <pre>exit</pre>
 
-## Back on the host
+## back on the host
 - Test run the custom Firefox setup. Note the PCSCLITE_CSOCK_NAME environment variable. This is needed for container host-guest communication!
 <pre>distrobox enter eparaksts -- env PCSCLITE_CSOCK_NAME=/run/pcscd/pcscd.comm firefox-esr --no-remote --profile ~/.firefox-eparaksts</pre>
-
 - This command should yield a separate Firefox ESR instance with the plugin active. Verify by visiting https://eparaksts.lv and trying to login with your eid. Note that you might have to try twice or thrice. It's a bit finicky sometimes!
-
 - Let's create a starter for this custom Firefox-with-Latvian-eID and for the Eparakstītājs 3 signing application:
 <pre>mkdir -p ~/.local/share/applications
 cat << 'EOF' > ~/.local/share/applications/eid.desktop
