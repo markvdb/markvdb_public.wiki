@@ -25,7 +25,7 @@ sudo apt update
 sudo apt install -y libpcsclite1 pcsc-tools opensc libnss3-tools</pre>
 
 - Install eparaksts software:
-<pre>
+```
 wget -qO- https://www.eparaksts.lv/files/ep3updates/debian/eparaksts-apt-public.asc | sudo gpg --dearmor -o /usr/share/keyrings/eparaksts-apt-keyring.gpg
 sudo rm -f /etc/apt/sources.list.d/eparaksts.list
 sudo bash -c 'cat > /etc/apt/sources.list.d/eparaksts.sources <<EOF
@@ -37,16 +37,16 @@ Architectures: amd64
 Signed-By: /usr/share/keyrings/eparaksts-apt-keyring.gpg
 EOF'
 sudo apt update && sudo apt install eparakstitajs3 latvia-eid-middleware eparaksts-token-signing
-</pre>
+```
 
 - Install Firefox extended service release:
-<pre>
+```
 sudo install -d -m 0755 /etc/apt/keyrings
 curl -fsSL https://packages.mozilla.org/apt/repo-signing-key.gpg | sudo tee /etc/apt/keyrings/packages.mozilla.org.asc > /dev/null
 echo "deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.asc] https://packages.mozilla.org/apt mozilla main" | sudo tee /etc/apt/sources.list.d/mozilla.list > /dev/null
 printf "Package: *\nPin: origin packages.mozilla.org\nPin-Priority: 1000\n" | sudo tee /etc/apt/preferences.d/mozilla
 sudo apt update && sudo apt install -y firefox-esr
-</pre>
+```
 
 - You don't want to mess up your host's Firefox profile, so create a custom Firefox profile for the eparaksts container:
 <pre>
