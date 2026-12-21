@@ -11,7 +11,9 @@ Install basic eid tooling:
 <pre>sudo apt install -y libpcsclite1 pcsc-tools opensc libnss3-tools</pre>
 
 Create a Ubuntu 26.04 LTS container:
-<pre>distrobox create --name eparaksts --image ubuntu:26.04 --additional-flags "--volume /run/pcscd:/run/pcscd"
+<pre>
+distrobox create --name eparaksts --image ubuntu:26.04 --additional-flags "--volume /run/pcscd:/run/pcscd"
+</pre>
 
 Enter the Ubuntu 26.04 LTS container
 <pre>distrobox enter eparaksts</pre>
