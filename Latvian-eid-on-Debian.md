@@ -27,7 +27,6 @@ sudo apt install -y libpcsclite1 pcsc-tools opensc libnss3-tools</pre>
 - Install eparaksts software:
 <pre>
 wget -qO- https://www.eparaksts.lv/files/ep3updates/debian/eparaksts-apt-public.asc | sudo gpg --dearmor -o /usr/share/keyrings/eparaksts-apt-keyring.gpg
-
 sudo rm -f /etc/apt/sources.list.d/eparaksts.list
 sudo bash -c 'cat > /etc/apt/sources.list.d/eparaksts.sources <<EOF
 Types: deb
@@ -37,7 +36,6 @@ Components: eparaksts
 Architectures: amd64
 Signed-By: /usr/share/keyrings/eparaksts-apt-keyring.gpg
 EOF'
-
 sudo apt update && sudo apt install eparakstitajs3 latvia-eid-middleware eparaksts-token-signing
 </pre>
 
